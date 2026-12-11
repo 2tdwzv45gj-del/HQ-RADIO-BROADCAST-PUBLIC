@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-10-29T11:59:55.205437+00:00",
-  "count": 779,
+  "updatedAt": "2026-12-11T15:04:53.492172+00:00",
+  "count": 786,
   "stations": [
     {
       "id": "847ab878-67d8-49c1-9587-4098f3da3515",
@@ -24961,6 +24961,228 @@
       "rescanBatch": "four-stations-2026-10-27",
       "addedAt": "2026-10-27T21:17:18.213558+00:00",
       "reviewDecision": "KEEP"
+    },
+    {
+      "id": "f72d2f35-f4cc-47b5-8a8c-2126c3cfb3f3",
+      "name": "FutuRock",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "state": "Buenos Aires",
+      "language": "spanish",
+      "genres": [
+        "alternative",
+        "pop",
+        "rock"
+      ],
+      "codecDeclared": "AAC",
+      "bitrateDeclared": 149,
+      "streamUrl": "https://mdstrm.com/audio/5d9d019112cbbb45d6a50960/live.m3u8",
+      "homepage": "https://futurock.live/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": "2026-12-11T15:04:53.492172+00:00",
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Playlist HLS HTTP 200; variante e segmento MPEG-TS ricevuti correttamente. Codec AAC-LC dichiarato dalla playlist, banda dichiarata circa 149 kbps. Stabilità prolungata e ascolto non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Playlist HLS HTTP 200; variante e segmento MPEG-TS ricevuti correttamente. Codec AAC-LC dichiarato dalla playlist, banda dichiarata circa 149 kbps. Stabilità prolungata e ascolto non verificati.",
+      "reviewedAt": "2026-12-11T15:04:53.492172+00:00"
+    },
+    {
+      "id": "95699a19-7d7f-462f-9055-0fd123987275",
+      "name": "FM Horizonte 101.9",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "state": "Buenos Aires",
+      "language": "spanish",
+      "genres": [
+        "classic hits",
+        "pop"
+      ],
+      "codecDeclared": "AAC",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://redirector.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/hztear/playlist/manifest/gotardisz/audio/now/livestream1.m3u8",
+      "homepage": "https://horizonte.perfil.com/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": false,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Codec e bitrate dichiarati da fonti esterne; flusso non ancora testato direttamente."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Candidato aggiunto per revisione; verifica diretta del flusso ancora da eseguire.",
+      "reviewedAt": "2026-12-11T14:59:02.741504+00:00"
+    },
+    {
+      "id": "bd03bb74-20d9-49e5-a3e7-214a94ead516",
+      "name": "Nacional Clásica FM 96.7",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "state": "Buenos Aires",
+      "language": "spanish",
+      "genres": [
+        "classical",
+        "culture"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 160,
+      "streamUrl": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad37",
+      "homepage": "https://www.radionacional.com.ar/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": false,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Codec e bitrate dichiarati da fonti esterne; flusso non ancora testato direttamente."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Candidato aggiunto per revisione; verifica diretta del flusso ancora da eseguire.",
+      "reviewedAt": "2026-12-11T14:59:02.741511+00:00"
+    },
+    {
+      "id": "dc7dc78b-7d1e-4c06-8fc6-29928ef6ea88",
+      "name": "Radio Ciudad AM 1110",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "state": "Buenos Aires",
+      "language": "spanish",
+      "genres": [
+        "news",
+        "culture",
+        "talk"
+      ],
+      "codecDeclared": "AAC",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://media.radios.ar:1110/",
+      "homepage": "https://buenosaires.gob.ar/radiociudad",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": false,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Codec e bitrate dichiarati da fonti esterne; flusso non ancora testato direttamente."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Candidato aggiunto per revisione; verifica diretta del flusso ancora da eseguire.",
+      "reviewedAt": "2026-12-11T14:59:02.741516+00:00"
+    },
+    {
+      "id": "8e65935e-19e8-4983-a14e-be457e7d953b",
+      "name": "Radio Disney Argentina 94.3",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "state": "Buenos Aires",
+      "language": "spanish",
+      "genres": [
+        "pop",
+        "hits",
+        "top 40"
+      ],
+      "codecDeclared": "AAC+",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA_ADP.aac",
+      "homepage": "https://ar.radiodisney.com/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": false,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Codec e bitrate dichiarati da fonti esterne; flusso non ancora testato direttamente."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Candidato aggiunto per revisione; verifica diretta del flusso ancora da eseguire.",
+      "reviewedAt": "2026-12-11T14:59:02.741521+00:00"
+    },
+    {
+      "id": "8abc3500-b5fd-47d0-a057-de983e3ef8ec",
+      "name": "Radio Nacional Folklórica 98.7",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "state": "Buenos Aires",
+      "language": "spanish",
+      "genres": [
+        "folk",
+        "folklore",
+        "traditional"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 160,
+      "streamUrl": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad38",
+      "homepage": "https://www.nacionalfolklorica.com.ar/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": false,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Codec e bitrate dichiarati da fonti esterne; flusso non ancora testato direttamente."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Candidato aggiunto per revisione; verifica diretta del flusso ancora da eseguire.",
+      "reviewedAt": "2026-12-11T14:59:02.741525+00:00"
+    },
+    {
+      "id": "c0ed2153-d7cf-4eff-a159-31437d338c79",
+      "name": "Radio Universidad FM 91.1 UTN Resistencia",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "state": "Resistencia, Chaco",
+      "language": "spanish",
+      "genres": [
+        "news",
+        "culture",
+        "university"
+      ],
+      "codecDeclared": "AAC+",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://01.solumedia.com.ar:8336/;type=mp3",
+      "homepage": "https://radiouniversidad911.com.ar/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": "2026-12-11T15:04:53.492172+00:00",
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Endpoint HTTP 200; ricevuti 65536 byte con Content-Type audio/aacp. Codec corretto in AAC+. Bitrate effettivo e stabilità prolungata non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Endpoint HTTP 200; ricevuti 65536 byte con Content-Type audio/aacp. Codec corretto in AAC+. Bitrate effettivo e stabilità prolungata non verificati.",
+      "reviewedAt": "2026-12-11T15:04:53.492172+00:00"
     }
   ]
 }
