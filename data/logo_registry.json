@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-10-15T21:21:01.006665+00:00",
+  "generatedAt": "2026-12-13T10:54:52.391829+00:00",
   "sourceCatalog": "curated_stations.json",
   "sourceReport": "logo_scan_all_report.json",
   "catalogModified": false,
@@ -19156,6 +19156,60 @@
       "fallback": "none",
       "notes": "",
       "logoReviewedAt": "2026-10-16T13:23:00.241444"
+    },
+    {
+      "stationId": "adb62b8e-4eab-4370-9545-f568340a47e5",
+      "stationName": "Radio Centraal",
+      "country": "Belgium",
+      "countryCode": "BE",
+      "homepage": "https://www.radiocentraal.be/",
+      "streamUrl": "https://streams.movemedia.eu/centraal",
+      "familySuggestion": "",
+      "existingLogoUrl": "",
+      "candidateLogos": [],
+      "status": "LOGO_REVIEWED",
+      "approvedLogoUrl": "https://www.radiocentraal.be/favicon.ico",
+      "approvedByUser": true,
+      "logoSource": "manual_selection",
+      "fallback": "none",
+      "notes": "Official website favicon; local copy stored as fallback.",
+      "logoReviewedAt": "2026-12-13T10:54:52.391829+00:00"
+    },
+    {
+      "stationId": "e465e60c-1974-4761-91c1-4defe0e176b9",
+      "stationName": "Radio Barbier",
+      "country": "Belgium",
+      "countryCode": "BE",
+      "homepage": "https://www.radiobarbier.be/",
+      "streamUrl": "https://server6.radio-streams.net/proxy/barbierv/stream",
+      "familySuggestion": "",
+      "existingLogoUrl": "",
+      "candidateLogos": [],
+      "status": "LOGO_REVIEWED",
+      "approvedLogoUrl": "",
+      "approvedByUser": false,
+      "logoSource": "",
+      "fallback": "country_flag",
+      "notes": "No reliable station logo found; use Belgium flag fallback.",
+      "logoReviewedAt": "2026-12-13T10:54:52.391829+00:00"
+    },
+    {
+      "stationId": "e98d6d5e-f7c7-4e77-ad20-40d19403899a",
+      "stationName": "Omroep Neteland",
+      "country": "Belgium",
+      "countryCode": "BE",
+      "homepage": "https://www.omroepneteland.be/",
+      "streamUrl": "https://media1.hostin.cc/omroepneteland.mp3",
+      "familySuggestion": "",
+      "existingLogoUrl": "",
+      "candidateLogos": [],
+      "status": "LOGO_REVIEWED",
+      "approvedLogoUrl": "https://www.omroepneteland.be/img/logo_omroepneteland_top.png",
+      "approvedByUser": true,
+      "logoSource": "manual_selection",
+      "fallback": "none",
+      "notes": "Official logo PNG from station website; local copy stored as fallback.",
+      "logoReviewedAt": "2026-12-13T10:54:52.391829+00:00"
     }
   ]
 }

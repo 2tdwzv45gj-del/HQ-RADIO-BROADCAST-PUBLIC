@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-13T10:44:32.101201+00:00",
+  "updatedAt": "2026-12-13T10:54:52.391829+00:00",
   "count": 811,
   "stations": [
     {
@@ -25892,8 +25892,8 @@
       "codecDeclared": "MP3",
       "bitrateDeclared": 320,
       "streamUrl": "https://streams.movemedia.eu/centraal",
-      "homepage": "",
-      "favicon": "",
+      "homepage": "https://www.radiocentraal.be/",
+      "favicon": "https://www.radiocentraal.be/favicon.ico",
       "votes": 0,
       "lastCheckOk": true,
       "qualityClass": "UNVERIFIED",
@@ -25908,7 +25908,7 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "Independent Antwerp community radio; alternative, underground and experimental programming.",
       "id": "adb62b8e-4eab-4370-9545-f568340a47e5",
-      "reviewedAt": "2026-12-13T10:44:32.100885+00:00"
+      "reviewedAt": "2026-12-13T10:54:52.391829+00:00"
     },
     {
       "name": "Radio Barbier",
@@ -25926,7 +25926,7 @@
       "codecDeclared": "MP3",
       "bitrateDeclared": 256,
       "streamUrl": "https://server6.radio-streams.net/proxy/barbierv/stream",
-      "homepage": "",
+      "homepage": "https://www.radiobarbier.be/",
       "favicon": "",
       "votes": 0,
       "lastCheckOk": true,
@@ -25942,7 +25942,7 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "Independent local radio near Antwerp; includes dedicated rock and new-wave programmes.",
       "id": "e465e60c-1974-4761-91c1-4defe0e176b9",
-      "reviewedAt": "2026-12-13T10:44:32.101194+00:00"
+      "reviewedAt": "2026-12-13T10:54:52.391829+00:00"
     },
     {
       "name": "Omroep Neteland",
@@ -25958,8 +25958,8 @@
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
       "streamUrl": "https://media1.hostin.cc/omroepneteland.mp3",
-      "homepage": "",
-      "favicon": "",
+      "homepage": "https://www.omroepneteland.be/",
+      "favicon": "https://www.omroepneteland.be/img/logo_omroepneteland_top.png",
       "votes": 0,
       "lastCheckOk": true,
       "qualityClass": "UNVERIFIED",
@@ -25974,7 +25974,7 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "Regional radio in Antwerp province with rock-focused programming.",
       "id": "e98d6d5e-f7c7-4e77-ad20-40d19403899a",
-      "reviewedAt": "2026-12-13T10:44:32.101200+00:00"
+      "reviewedAt": "2026-12-13T10:54:52.391829+00:00"
     }
   ]
 }
