@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-11T15:04:53.492172+00:00",
-  "count": 786,
+  "updatedAt": "2026-12-13T10:09:10.319679+00:00",
+  "count": 796,
   "stations": [
     {
       "id": "847ab878-67d8-49c1-9587-4098f3da3515",
@@ -25183,6 +25183,336 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "Endpoint HTTP 200; ricevuti 65536 byte con Content-Type audio/aacp. Codec corretto in AAC+. Bitrate effettivo e stabilità prolungata non verificati.",
       "reviewedAt": "2026-12-11T15:04:53.492172+00:00"
+    },
+    {
+      "id": "b9ba1039-ddf8-4ed9-9725-a58d7cf23436",
+      "name": "Gold 104.3",
+      "country": "Australia",
+      "countryCode": "AU",
+      "state": "Victoria",
+      "language": "english",
+      "genres": [
+        "pop",
+        "hits",
+        "80s",
+        "90s"
+      ],
+      "codecDeclared": "AAC+",
+      "bitrateDeclared": null,
+      "streamUrl": "https://14533.live.streamtheworld.com/ARN_GOLD1043AAC.aac",
+      "homepage": "https://www.gold1043.com.au/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP e dati audio verificati. Stabilita prolungata e ascolto non ancora verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente australiana; bitrate lasciato vuoto quando non verificato.",
+      "reviewedAt": "2026-12-13T10:09:10.319679+00:00"
+    },
+    {
+      "id": "48671fb1-7f76-45ba-b7d0-5214f6436295",
+      "name": "Double J Queensland",
+      "country": "Australia",
+      "countryCode": "AU",
+      "state": "Queensland",
+      "language": "english",
+      "genres": [
+        "alternative",
+        "indie",
+        "rock",
+        "electronic"
+      ],
+      "codecDeclared": null,
+      "bitrateDeclared": null,
+      "streamUrl": "https://mediaserviceslive.akamaized.net/hls/live/2038342/doublejqld/index.m3u8",
+      "homepage": "https://www.abc.net.au/listen/doublej",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP e dati audio verificati. Stabilita prolungata e ascolto non ancora verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente australiana; bitrate lasciato vuoto quando non verificato.",
+      "reviewedAt": "2026-12-13T10:09:10.319679+00:00"
+    },
+    {
+      "id": "8b47ea50-699c-4c3a-ae8e-bb717ec52cde",
+      "name": "SBS Chill",
+      "country": "Australia",
+      "countryCode": "AU",
+      "state": "Australia",
+      "language": "english",
+      "genres": [
+        "chill",
+        "electronic",
+        "ambient",
+        "lounge"
+      ],
+      "codecDeclared": "AAC+",
+      "bitrateDeclared": null,
+      "streamUrl": "http://sbs-ice.streamguys1.com/sbschill",
+      "homepage": "https://www.sbs.com.au/audio/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP e dati audio verificati. Stabilita prolungata e ascolto non ancora verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente australiana; bitrate lasciato vuoto quando non verificato.",
+      "reviewedAt": "2026-12-13T10:09:10.319679+00:00"
+    },
+    {
+      "id": "7ec758e3-3ebf-47f8-9233-92e44918f7c4",
+      "name": "Smooth FM Brisbane",
+      "country": "Australia",
+      "countryCode": "AU",
+      "state": "Queensland",
+      "language": "english",
+      "genres": [
+        "adult contemporary",
+        "pop",
+        "soul",
+        "easy listening"
+      ],
+      "codecDeclared": "AAC+",
+      "bitrateDeclared": null,
+      "streamUrl": "https://28803.live.streamtheworld.com/SMOOTH_BRISBANE_AAC128.aac",
+      "homepage": "https://smooth.com.au/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP e dati audio verificati. Stabilita prolungata e ascolto non ancora verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente australiana; bitrate lasciato vuoto quando non verificato.",
+      "reviewedAt": "2026-12-13T10:09:10.319679+00:00"
+    },
+    {
+      "id": "bb81376b-7ed6-426d-bd5c-aa1dc4954ed4",
+      "name": "KIIS 106.5",
+      "country": "Australia",
+      "countryCode": "AU",
+      "state": "New South Wales",
+      "language": "english",
+      "genres": [
+        "pop",
+        "hits",
+        "dance",
+        "entertainment"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://27263.live.streamtheworld.com/ARN_KIIS1065_SC",
+      "homepage": "https://www.kiis1065.com.au/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP e dati audio verificati. Stabilita prolungata e ascolto non ancora verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente australiana; bitrate lasciato vuoto quando non verificato.",
+      "reviewedAt": "2026-12-13T10:09:10.319679+00:00"
+    },
+    {
+      "id": "4b20c119-7d48-4d3d-81e2-55f40afc46f3",
+      "name": "Nova 969",
+      "country": "Australia",
+      "countryCode": "AU",
+      "state": "New South Wales",
+      "language": "english",
+      "genres": [
+        "pop",
+        "hits",
+        "dance",
+        "entertainment"
+      ],
+      "codecDeclared": "AAC+",
+      "bitrateDeclared": null,
+      "streamUrl": "https://27263.live.streamtheworld.com/NOVA_969_AAC128_SC",
+      "homepage": "https://www.novafm.com.au/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP e dati audio verificati. Stabilita prolungata e ascolto non ancora verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente australiana; bitrate lasciato vuoto quando non verificato.",
+      "reviewedAt": "2026-12-13T10:09:10.319679+00:00"
+    },
+    {
+      "id": "64eeaab0-dfbb-4cc7-8f67-3c3a1b181e53",
+      "name": "CADA",
+      "country": "Australia",
+      "countryCode": "AU",
+      "state": "New South Wales",
+      "language": "english",
+      "genres": [
+        "urban",
+        "hip-hop",
+        "R&B",
+        "rap"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://27263.live.streamtheworld.com/ARN_CADA_SC",
+      "homepage": "https://www.cada.com.au/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP e dati audio verificati. Stabilita prolungata e ascolto non ancora verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente australiana; bitrate lasciato vuoto quando non verificato.",
+      "reviewedAt": "2026-12-13T10:09:10.319679+00:00"
+    },
+    {
+      "id": "32b1c54d-f5eb-4c82-b6bf-e98e3b506f8a",
+      "name": "Nova Nation",
+      "country": "Australia",
+      "countryCode": "AU",
+      "state": "Australia",
+      "language": "english",
+      "genres": [
+        "dance",
+        "electronic",
+        "house",
+        "EDM"
+      ],
+      "codecDeclared": "AAC+",
+      "bitrateDeclared": null,
+      "streamUrl": "https://28853.live.streamtheworld.com/NOVA_NATION_SYDNEY_AAC128_SC",
+      "homepage": "https://www.novafm.com.au/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP e dati audio verificati. Stabilita prolungata e ascolto non ancora verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente australiana; bitrate lasciato vuoto quando non verificato.",
+      "reviewedAt": "2026-12-13T10:09:10.319679+00:00"
+    },
+    {
+      "id": "3e2e6e43-97bd-4ccc-bc24-3670e8d411af",
+      "name": "Double J",
+      "country": "Australia",
+      "countryCode": "AU",
+      "state": "Australia",
+      "language": "english",
+      "genres": [
+        "alternative",
+        "indie",
+        "rock",
+        "electronic"
+      ],
+      "codecDeclared": null,
+      "bitrateDeclared": null,
+      "streamUrl": "https://mediaserviceslive.akamaized.net/hls/live/2038315/doublejnsw/masterhq.m3u8",
+      "homepage": "https://www.abc.net.au/listen/doublej",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP e dati audio verificati. Stabilita prolungata e ascolto non ancora verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente australiana; bitrate lasciato vuoto quando non verificato.",
+      "reviewedAt": "2026-12-13T10:09:10.319679+00:00"
+    },
+    {
+      "id": "d4ab5388-cb20-4acb-bb9c-94cfbe5847e3",
+      "name": "River 949",
+      "country": "Australia",
+      "countryCode": "AU",
+      "state": "Queensland",
+      "language": "english",
+      "genres": [
+        "adult contemporary",
+        "pop",
+        "hits",
+        "entertainment"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://29321.live.streamtheworld.com/IPS_RIVER949_SC",
+      "homepage": "https://river949.com.au/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP e dati audio verificati. Stabilita prolungata e ascolto non ancora verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente australiana; bitrate lasciato vuoto quando non verificato.",
+      "reviewedAt": "2026-12-13T10:09:10.319679+00:00"
     }
   ]
 }
