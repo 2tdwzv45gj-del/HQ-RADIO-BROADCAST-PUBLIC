@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-13T10:18:42.669892+00:00",
-  "count": 795,
+  "updatedAt": "2026-12-13T10:28:53.035886+00:00",
+  "count": 808,
   "stations": [
     {
       "id": "847ab878-67d8-49c1-9587-4098f3da3515",
@@ -25483,6 +25483,396 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "Nuova emittente australiana; bitrate lasciato vuoto quando non verificato.",
       "reviewedAt": "2026-12-13T10:09:10.319679+00:00"
+    },
+    {
+      "id": "4004a593-9759-43aa-9f46-0c5505060442",
+      "name": "Yurd FM",
+      "country": "Azerbaijan",
+      "countryCode": "AZ",
+      "state": "",
+      "language": "",
+      "genres": [
+        "Folk azero"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 192,
+      "streamUrl": "https://icecast.livetv.az/yurdfm",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP 200/206 e 65536 byte audio/mpeg verificati. Bitrate dichiarato da directory, non misurato; stabilita prolungata e ascolto non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente azera. Flusso testato con ricezione di dati audio; bitrate dichiarato non misurato.",
+      "reviewedAt": "2026-12-13T10:28:53.035886+00:00"
+    },
+    {
+      "id": "8d65da6d-f5db-4da4-9296-3e60d13ebe3a",
+      "name": "Xezer FM",
+      "country": "Azerbaijan",
+      "countryCode": "AZ",
+      "state": "",
+      "language": "",
+      "genres": [
+        "Pop e hit"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 160,
+      "streamUrl": "https://s40.myradiostream.com/:22546/listen.mp3?",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP 200/206 e 65536 byte audio/mpeg verificati. Bitrate dichiarato da directory, non misurato; stabilita prolungata e ascolto non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente azera. Flusso testato con ricezione di dati audio; bitrate dichiarato non misurato.",
+      "reviewedAt": "2026-12-13T10:28:53.035886+00:00"
+    },
+    {
+      "id": "9f881526-fd3e-4609-8585-85a4378f47f1",
+      "name": "NAZ Radio",
+      "country": "Azerbaijan",
+      "countryCode": "AZ",
+      "state": "",
+      "language": "",
+      "genres": [
+        "Pop"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 192,
+      "streamUrl": "https://s2.myradiostream.com/5286/listen.mp3",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP 200/206 e 65536 byte audio/mpeg verificati. Bitrate dichiarato da directory, non misurato; stabilita prolungata e ascolto non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente azera. Flusso testato con ricezione di dati audio; bitrate dichiarato non misurato.",
+      "reviewedAt": "2026-12-13T10:28:53.035886+00:00"
+    },
+    {
+      "id": "0eaccee1-39de-4643-bb16-6db46c56cb10",
+      "name": "Baku Jazz Radio",
+      "country": "Azerbaijan",
+      "countryCode": "AZ",
+      "state": "",
+      "language": "",
+      "genres": [
+        "Jazz"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 192,
+      "streamUrl": "https://a9.asurahosting.com/listen/bakujazzredio/radio.mp3",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP 200/206 e 65536 byte audio/mpeg verificati. Bitrate dichiarato da directory, non misurato; stabilita prolungata e ascolto non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente azera. Flusso testato con ricezione di dati audio; bitrate dichiarato non misurato.",
+      "reviewedAt": "2026-12-13T10:28:53.035886+00:00"
+    },
+    {
+      "id": "aafacd6f-a193-428d-9f61-5aead595fa05",
+      "name": "Media FM Jazz",
+      "country": "Azerbaijan",
+      "countryCode": "AZ",
+      "state": "",
+      "language": "",
+      "genres": [
+        "Jazz"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "http://icecast.livetv.az/mediajazz",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP 200/206 e 65536 byte audio/mpeg verificati. Bitrate dichiarato da directory, non misurato; stabilita prolungata e ascolto non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente azera. Flusso testato con ricezione di dati audio; bitrate dichiarato non misurato.",
+      "reviewedAt": "2026-12-13T10:28:53.035886+00:00"
+    },
+    {
+      "id": "4622827f-350f-41ba-ba64-e616d7cad9f3",
+      "name": "Baku Retro FM",
+      "country": "Azerbaijan",
+      "countryCode": "AZ",
+      "state": "",
+      "language": "",
+      "genres": [
+        "Rétro e oldies"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 192,
+      "streamUrl": "https://stream.bakuradioalliance.az/retrofm",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP 200/206 e 65536 byte audio/mpeg verificati. Bitrate dichiarato da directory, non misurato; stabilita prolungata e ascolto non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente azera. Flusso testato con ricezione di dati audio; bitrate dichiarato non misurato.",
+      "reviewedAt": "2026-12-13T10:28:53.035886+00:00"
+    },
+    {
+      "id": "ca71f266-c76e-4f6f-abac-e5dfd1fdaa63",
+      "name": "Baku Hit FM",
+      "country": "Azerbaijan",
+      "countryCode": "AZ",
+      "state": "",
+      "language": "",
+      "genres": [
+        "Hit e pop"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 192,
+      "streamUrl": "https://stream.bakuradioalliance.az/hitfm",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP 200/206 e 65536 byte audio/mpeg verificati. Bitrate dichiarato da directory, non misurato; stabilita prolungata e ascolto non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente azera. Flusso testato con ricezione di dati audio; bitrate dichiarato non misurato.",
+      "reviewedAt": "2026-12-13T10:28:53.035886+00:00"
+    },
+    {
+      "id": "76acfb94-67a0-4a12-96fa-f980ccaecd69",
+      "name": "Dalga FM 92.5",
+      "country": "Azerbaijan",
+      "countryCode": "AZ",
+      "state": "",
+      "language": "",
+      "genres": [
+        "Folk e pop"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://live.dinle.az/dalgafm",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP 200/206 e 65536 byte audio/mpeg verificati. Bitrate dichiarato da directory, non misurato; stabilita prolungata e ascolto non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente azera. Flusso testato con ricezione di dati audio; bitrate dichiarato non misurato.",
+      "reviewedAt": "2026-12-13T10:28:53.035886+00:00"
+    },
+    {
+      "id": "354f79c4-ab1d-4ecb-8167-223f381eaddd",
+      "name": "Anti Radio",
+      "country": "Azerbaijan",
+      "countryCode": "AZ",
+      "state": "",
+      "language": "",
+      "genres": [
+        "Elettronica e deep house"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://stream.antiradio.net/listen/anti_radio/mp3",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP 200/206 e 65536 byte audio/mpeg verificati. Bitrate dichiarato da directory, non misurato; stabilita prolungata e ascolto non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente azera. Flusso testato con ricezione di dati audio; bitrate dichiarato non misurato.",
+      "reviewedAt": "2026-12-13T10:28:53.035886+00:00"
+    },
+    {
+      "id": "d7268582-b007-4249-b5cb-2a7dfb052dd4",
+      "name": "Media FM Relax",
+      "country": "Azerbaijan",
+      "countryCode": "AZ",
+      "state": "",
+      "language": "",
+      "genres": [
+        "Chill-out"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "http://icecast.livetv.az/mediarelax",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP 200/206 e 65536 byte audio/mpeg verificati. Bitrate dichiarato da directory, non misurato; stabilita prolungata e ascolto non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente azera. Flusso testato con ricezione di dati audio; bitrate dichiarato non misurato.",
+      "reviewedAt": "2026-12-13T10:28:53.035886+00:00"
+    },
+    {
+      "id": "eabdd59c-c168-4cdf-bf69-21c207f5013f",
+      "name": "106.3 FM",
+      "country": "Azerbaijan",
+      "countryCode": "AZ",
+      "state": "",
+      "language": "",
+      "genres": [
+        "Musica e programmi"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 192,
+      "streamUrl": "https://audiostr.atv.az/106.3fm",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP 200/206 e 65536 byte audio/mpeg verificati. Bitrate dichiarato da directory, non misurato; stabilita prolungata e ascolto non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente azera. Flusso testato con ricezione di dati audio; bitrate dichiarato non misurato.",
+      "reviewedAt": "2026-12-13T10:28:53.035886+00:00"
+    },
+    {
+      "id": "e30213f6-6e1e-4410-b035-e49cb61a3c30",
+      "name": "Media FM Mugam",
+      "country": "Azerbaijan",
+      "countryCode": "AZ",
+      "state": "",
+      "language": "",
+      "genres": [
+        "Musica tradizionale"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "http://icecast.livetv.az/mediamugam",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP 200/206 e 65536 byte audio/mpeg verificati. Bitrate dichiarato da directory, non misurato; stabilita prolungata e ascolto non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente azera. Flusso testato con ricezione di dati audio; bitrate dichiarato non misurato.",
+      "reviewedAt": "2026-12-13T10:28:53.035886+00:00"
+    },
+    {
+      "id": "820822a1-b935-4f0b-aa46-b3e80370155f",
+      "name": "Radio Enerji 101.1",
+      "country": "Azerbaijan",
+      "countryCode": "AZ",
+      "state": "",
+      "language": "",
+      "genres": [
+        "Musica varia"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://icecast.livetv.az/antennfm",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Ricezione HTTP 200/206 e 65536 byte audio/mpeg verificati. Bitrate dichiarato da directory, non misurato; stabilita prolungata e ascolto non verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova emittente azera. Flusso testato con ricezione di dati audio; bitrate dichiarato non misurato.",
+      "reviewedAt": "2026-12-13T10:28:53.035886+00:00"
     }
   ]
 }
