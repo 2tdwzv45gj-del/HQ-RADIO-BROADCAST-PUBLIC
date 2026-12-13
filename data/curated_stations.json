@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-13T10:09:10.319679+00:00",
-  "count": 796,
+  "updatedAt": "2026-12-13T10:18:42.669892+00:00",
+  "count": 795,
   "stations": [
     {
       "id": "847ab878-67d8-49c1-9587-4098f3da3515",
@@ -11183,36 +11183,6 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "",
       "reviewedAt": "2026-10-13T20:59:38.270Z"
-    },
-    {
-      "id": "9647d94c-0601-11e8-ae97-52543be04c81",
-      "name": "KroneHit Radio",
-      "country": "Austria",
-      "countryCode": "AT",
-      "state": "",
-      "language": "german",
-      "genres": [
-        "adult contemporary"
-      ],
-      "codecDeclared": "AAC",
-      "bitrateDeclared": 163,
-      "streamUrl": "http://onair-ha1.krone.at/kronehit64.aac",
-      "homepage": "http://www.kronehit.at/",
-      "favicon": "http://www.kronehit.at/static/base/img/apple-touch-icon.f5c3420c154b.png",
-      "votes": 2246,
-      "lastCheckOk": true,
-      "qualityClass": "HQ_CANDIDATE",
-      "audioVerification": {
-        "status": "NOT_TESTED",
-        "checkedAt": null,
-        "measuredCodec": null,
-        "measuredBitrate": null,
-        "stability": null,
-        "notes": null
-      },
-      "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-19T21:52:54.744Z"
     },
     {
       "id": "c624a501-939a-11e9-a605-52543be04c81",
