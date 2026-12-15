@@ -11879,11 +11879,11 @@
         "measuredCodec": null,
         "measuredBitrate": null,
         "stability": null,
-        "notes": null
+        "notes": "Test HTTP dal Mac: content-type audio/aacp, icy-br 64. Stream raggiungibile; bitrate dichiarato dal server."
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T21:00:37.572Z"
+      "reviewNotes": "Flusso HTTPS verificato dal Mac: HTTP 200, AAC+ a 64 kbps. Funzionante, ma bitrate inferiore allo standard HQ del catalogo.",
+      "reviewedAt": "2026-12-15T21:28:45.103516+00:00"
     },
     {
       "id": "c685c086-b716-4edd-b313-d4a7baf1084c",
@@ -18734,11 +18734,11 @@
         "measuredCodec": null,
         "measuredBitrate": null,
         "stability": null,
-        "notes": null
+        "notes": "Test HTTP dal Mac: content-type audio/aacp, icy-br 64. Stream raggiungibile; bitrate dichiarato dal server."
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T12:37:10.402Z"
+      "reviewNotes": "Flusso HTTPS verificato dal Mac: HTTP 200, AAC+ a 64 kbps. Funzionante, ma bitrate inferiore allo standard HQ del catalogo.",
+      "reviewedAt": "2026-12-15T21:28:45.103516+00:00"
     },
     {
       "id": "9dba31a4-c01e-40cb-8a06-6a3fb2d1fadc",
@@ -26444,6 +26444,138 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "Aggiunta nella revisione catalogo Chile.",
       "reviewedAt": "2026-12-15T21:10:13.986120+00:00"
+    },
+    {
+      "id": "378352b8-ffa0-431b-b806-0eb5562df7b7",
+      "name": "Blu Radio",
+      "country": "Colombia",
+      "countryCode": "CO",
+      "state": "Bogotá",
+      "language": "spanish",
+      "genres": [
+        "news",
+        "talk",
+        "information",
+        "current affairs"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 256,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/BLURADIO.mp3",
+      "homepage": "https://www.bluradio.com/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Flusso HTTPS verificato dal Mac: HTTP 200, audio/mpeg, icy-br 256."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Flusso HTTPS verificato dal Mac: HTTP 200, audio/mpeg, icy-br 256.",
+      "reviewedAt": "2026-12-15T21:28:45.103516+00:00"
+    },
+    {
+      "id": "63366afe-8159-4e83-98d1-c9de468b7355",
+      "name": "BMor Medellín (ex Brutal FM)",
+      "country": "Colombia",
+      "countryCode": "CO",
+      "state": "Medellín",
+      "language": "spanish",
+      "genres": [
+        "pop",
+        "reggaeton",
+        "urban",
+        "latin"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 192,
+      "streamUrl": "https://streamingmediaradio.live/8086/stream",
+      "homepage": "https://www.b-mor.co",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Flusso HTTPS verificato dal Mac: HTTP 200, audio/mpeg, icy-br 192. Emittente identificata dalle fonti come BMor, già Brutal FM."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Flusso HTTPS verificato dal Mac: HTTP 200, audio/mpeg, icy-br 192. Emittente identificata dalle fonti come BMor, già Brutal FM.",
+      "reviewedAt": "2026-12-15T21:28:45.103516+00:00"
+    },
+    {
+      "id": "f636263b-eb1e-4aae-ab16-d41ee75b6578",
+      "name": "La Kalle",
+      "country": "Colombia",
+      "countryCode": "CO",
+      "state": "Bogotá",
+      "language": "spanish",
+      "genres": [
+        "latin",
+        "reggaeton",
+        "tropical",
+        "popular"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LA_KALLE_SC",
+      "homepage": "https://lakalle.bluradio.com/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Flusso HTTPS verificato dal Mac: HTTP 200, audio/mpeg, icy-br 128."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Flusso HTTPS verificato dal Mac: HTTP 200, audio/mpeg, icy-br 128.",
+      "reviewedAt": "2026-12-15T21:28:45.103516+00:00"
+    },
+    {
+      "id": "a3e27ad5-c90c-4938-b40b-89727d56feef",
+      "name": "Salsa y Más Cali",
+      "country": "Colombia",
+      "countryCode": "CO",
+      "state": "Cali",
+      "language": "spanish",
+      "genres": [
+        "salsa",
+        "tropical",
+        "latin",
+        "music"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://stream.zeno.fm/42w3pfn7pzzuv",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Flusso HTTPS verificato dal Mac: redirect a HTTPS, HTTP 200, audio/mpeg, icy-br 128."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Flusso HTTPS verificato dal Mac: redirect a HTTPS, HTTP 200, audio/mpeg, icy-br 128.",
+      "reviewedAt": "2026-12-15T21:28:45.103516+00:00"
     }
   ]
 }
