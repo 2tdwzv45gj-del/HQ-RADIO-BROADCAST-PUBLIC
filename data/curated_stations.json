@@ -10191,39 +10191,6 @@
       "reviewedAt": "2026-10-15T16:59:24.856Z"
     },
     {
-      "id": "e8f49fa4-5468-11ea-be63-52543be04c81",
-      "name": "IQ Radio",
-      "country": "Costa Rica",
-      "countryCode": "CR",
-      "state": "",
-      "language": "english,spanish",
-      "genres": [
-        "alternative",
-        "costa rica",
-        "pop",
-        "rock"
-      ],
-      "codecDeclared": "AAC+",
-      "bitrateDeclared": 112,
-      "streamUrl": "http://rtvhd.net:9942/;stream/1",
-      "homepage": "http://www.iqmedios.com/",
-      "favicon": "https://cdn-radiotime-logos.tunein.com/s50287q.png",
-      "votes": 1464,
-      "lastCheckOk": true,
-      "qualityClass": "UNVERIFIED",
-      "audioVerification": {
-        "status": "NOT_TESTED",
-        "checkedAt": null,
-        "measuredCodec": null,
-        "measuredBitrate": null,
-        "stability": null,
-        "notes": null
-      },
-      "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T19:08:08.926Z"
-    },
-    {
       "id": "db747080-d906-484c-9132-4b289dbb9c26",
       "name": "Irish Pub Radio",
       "country": "Ireland",
