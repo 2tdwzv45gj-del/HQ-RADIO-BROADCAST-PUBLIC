@@ -663,6 +663,7 @@ export default function Home() {
         <button onClick={() => setInfoOpen(v => !v)} aria-expanded={infoOpen} className="rounded-lg border border-white/15 px-3 py-2 text-sm">ⓘ INFO</button>
         <button onClick={() => setFavoritesOpen(v => !v)} aria-expanded={favoritesOpen} className="rounded-lg border border-white/15 px-3 py-2 text-sm">♥ Favorites ({favoriteStations.length})</button>
         <button onClick={() => setAddRadioOpen(v => !v)} aria-expanded={addRadioOpen} className="rounded-lg border border-white/15 px-3 py-2 text-sm">＋ Add radio</button>
+        <a href="https://buymeacoffee.com/HQradiobroadcast" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg border border-amber-300/40 bg-amber-300/10 px-3 py-2 text-sm font-semibold text-amber-200 shadow-sm transition hover:border-amber-300 hover:bg-amber-300/20 hover:shadow-[0_0_14px_rgba(252,211,77,0.18)]">☕ Support us</a>
       </div>
     </section>
     <section className="mx-auto max-w-7xl px-6 pb-20">
