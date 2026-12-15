@@ -26311,6 +26311,139 @@
       "reviewNotes": "Aggiunta approvata dall'utente dopo test tecnico positivo. Stabilità prolungata non ancora verificata.",
       "reviewedAt": "2026-12-13T11:18:08.557990+00:00",
       "state": "RJ"
+    },
+    {
+      "name": "Radio Futuro",
+      "country": "Chile",
+      "countryCode": "CL",
+      "language": "spanish",
+      "genres": [
+        "rock",
+        "classic rock",
+        "alternative rock",
+        "metal",
+        "music"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 192,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/FUTURO_SC.mp3",
+      "homepage": "https://www.futuro.cl/",
+      "id": "94103877-4c92-44c8-9aca-9c5604e09fd3",
+      "state": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Endpoint HTTP verificato dal Mac; bitrate effettivo non misurato."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Aggiunta nella revisione catalogo Chile.",
+      "reviewedAt": "2026-12-15T21:10:13.985713+00:00"
+    },
+    {
+      "name": "Radio Pudahuel",
+      "country": "Chile",
+      "countryCode": "CL",
+      "language": "spanish",
+      "genres": [
+        "pop",
+        "rock",
+        "talk",
+        "news"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://26583.live.streamtheworld.com/PUDAHUEL_SC",
+      "homepage": "https://www.pudahuel.cl/",
+      "id": "a7eb9358-d7c5-4992-9c44-eecd33ebcb39",
+      "state": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Endpoint HTTP verificato dal Mac; bitrate effettivo non misurato."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Aggiunta nella revisione catalogo Chile.",
+      "reviewedAt": "2026-12-15T21:10:13.986109+00:00"
+    },
+    {
+      "name": "Radio Corazón",
+      "country": "Chile",
+      "countryCode": "CL",
+      "language": "spanish",
+      "genres": [
+        "latin",
+        "pop",
+        "dance",
+        "music"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://24503.live.streamtheworld.com/CORAZON_SC",
+      "homepage": "https://www.corazon.cl/",
+      "id": "9f7205b8-b44e-492e-95fe-faa4ba25cd97",
+      "state": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Endpoint HTTP verificato dal Mac; bitrate effettivo non misurato."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Aggiunta nella revisione catalogo Chile.",
+      "reviewedAt": "2026-12-15T21:10:13.986115+00:00"
+    },
+    {
+      "name": "La Retro 80s Chile",
+      "country": "Chile",
+      "countryCode": "CL",
+      "language": "spanish",
+      "genres": [
+        "80s",
+        "oldies",
+        "pop",
+        "retro"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://s2.radio.co:80/s9ecef4f68/listen",
+      "homepage": "https://www.laretro.cl/",
+      "id": "392ff0ae-fed7-4668-8d03-ce7c279389af",
+      "state": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Endpoint HTTP verificato dal Mac; bitrate effettivo non misurato."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Aggiunta nella revisione catalogo Chile.",
+      "reviewedAt": "2026-12-15T21:10:13.986120+00:00"
     }
   ]
 }
