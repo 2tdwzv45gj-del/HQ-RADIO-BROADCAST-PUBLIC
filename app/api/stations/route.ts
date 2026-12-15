@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 
@@ -25,11 +26,27 @@ export async function GET(request: Request) {
   const query = (searchParams.get("q") || "").trim().slice(0, 100).toLowerCase();
   const country = (searchParams.get("country") || "").trim().slice(0, 100).toLowerCase();
   const tag = (searchParams.get("tag") || "").trim().slice(0, 60).toLowerCase();
+  const versionOnly = searchParams.get("versionOnly") === "1";
+  const refresh = searchParams.get("refresh") === "1";
 
   try {
     const dataDir = path.join(process.cwd(), "data");
     const curatedRaw = await readFile(path.join(dataDir, "curated_stations.json"), "utf8");
     const manualRaw = await readFile(path.join(dataDir, "stations.json"), "utf8");
+    const version = createHash("sha256")
+      .update(curatedRaw)
+      .update("\\0")
+      .update(manualRaw)
+      .digest("hex")
+      .slice(0, 16);
+
+    if (versionOnly) {
+      return NextResponse.json(
+        { version },
+        { headers: { "Cache-Control": "no-store, max-age=0" } },
+      );
+    }
+
     const curatedData = JSON.parse(curatedRaw) as { stations?: CuratedStation[] };
     const manualData = JSON.parse(manualRaw) as { stations?: Array<Record<string, unknown>> };
     const curated = Array.isArray(curatedData.stations) ? curatedData.stations : [];
@@ -99,11 +116,12 @@ export async function GET(request: Request) {
     return NextResponse.json(
       {
         stations: results,
+        version,
         count: results.length,
         source: "curated_stations.json",
         note: "Catalogo curato manualmente. Il bitrate dichiarato non certifica da solo la qualità audio effettiva.",
       },
-      { headers: { "Cache-Control": "public, s-maxage=300, stale-while-revalidate=600" } },
+      { headers: { "Cache-Control": refresh ? "no-store, max-age=0" : "public, s-maxage=300, stale-while-revalidate=600" } },
     );
   } catch {
     return NextResponse.json(

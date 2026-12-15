@@ -47,6 +47,7 @@ const countryFlag = (country: string, registeredCode = "") => {
 export default function Home() {
   const [stations, setStations] = useState<Station[]>([]);
   const [publicStations, setPublicStations] = useState<Station[]>([]);
+  const catalogVersionRef = useRef("");
   const [stationLogos, setStationLogos] = useState<Record<string, { logoUrl: string; localLogoUrl: string; fallback: string; countryCode: string }>>({});
   const [query, setQuery] = useState("");
   const [showResults, setShowResults] = useState(false);
@@ -124,6 +125,8 @@ export default function Home() {
   const [theme, setTheme] = useState("amber");
   const [themeReady, setThemeReady] = useState(false);
   const [settingsOpen, setSettingsOpen] = useState(false);
+  const [catalogUpdating, setCatalogUpdating] = useState(false);
+  const [catalogUpdateMessage, setCatalogUpdateMessage] = useState("");
   const [infoOpen, setInfoOpen] = useState(false);
   const [visualStyle, setVisualStyle] = useState("globe");
   const [visualStyleReady, setVisualStyleReady] = useState(false);
@@ -319,6 +322,7 @@ export default function Home() {
         const response = await fetch("/api/stations");
         const data = await response.json();
         if (!response.ok) throw new Error(data.error || "Catalog unavailable");
+        catalogVersionRef.current = typeof data.version === "string" ? data.version : "";
         setPublicStations((data.stations || []) as Station[]);
       } catch (e) {
         setError(e instanceof Error ? e.message : "Catalog unavailable");
@@ -328,6 +332,38 @@ export default function Home() {
     }
     loadCatalog();
   }, []);
+
+  async function checkCatalogUpdates() {
+    if (catalogUpdating) return;
+    setCatalogUpdating(true);
+    setCatalogUpdateMessage("Checking catalog...");
+    try {
+      const versionResponse = await fetch("/api/stations?versionOnly=1", { cache: "no-store" });
+      if (!versionResponse.ok) throw new Error("Version check failed");
+      const versionData = await versionResponse.json();
+
+      if (typeof versionData.version !== "string") throw new Error("Invalid catalog version");
+
+      if (versionData.version === catalogVersionRef.current && catalogVersionRef.current) {
+        setCatalogUpdateMessage("Catalog is already up to date.");
+        return;
+      }
+
+      const catalogResponse = await fetch("/api/stations?refresh=1", { cache: "no-store" });
+      const catalogData = await catalogResponse.json();
+      if (!catalogResponse.ok) throw new Error(catalogData.error || "Catalog update failed");
+
+      catalogVersionRef.current = typeof catalogData.version === "string"
+        ? catalogData.version
+        : versionData.version;
+      setPublicStations((catalogData.stations || []) as Station[]);
+      setCatalogUpdateMessage("Catalog successfully updated.");
+    } catch {
+      setCatalogUpdateMessage("Unable to check for catalog updates. Please try again.");
+    } finally {
+      setCatalogUpdating(false);
+    }
+  }
 
   useEffect(() => {
     if (!personalLibraryReady) return;
@@ -605,7 +641,7 @@ export default function Home() {
       <div className="mx-auto flex max-w-7xl items-center gap-3">
         <img src="/icons/icon-192.png" alt="HQ Radio Broadcast logo" className="h-10 w-10 shrink-0 rounded-xl border-2 border-[var(--theme-accent)] object-cover shadow-[0_0_12px_var(--theme-accent)]" />
         <div><strong className="tracking-[0.16em]">RADIO BROADCAST</strong><p className="text-xs text-slate-400">THE WORLD, IN HIGH QUALITY</p></div>
-        <div className="relative ml-auto"><button type="button" onClick={() => setSettingsOpen(open => !open)} aria-label="Settings" aria-expanded={settingsOpen} className="grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/5 text-xl text-slate-200 transition hover:border-[var(--theme-accent)]" title="Settings">⚙</button>{settingsOpen && <div className="absolute right-0 top-12 z-50 w-60 rounded-xl border border-white/15 bg-[#151a22] p-4 shadow-2xl"><h2 className="mb-3 text-sm font-semibold text-white">Settings</h2><label htmlFor="hq-theme" className="mb-2 block text-xs text-slate-400">Appearance · Theme</label><select id="hq-theme" value={theme} onChange={e => setTheme(e.target.value)} className="w-full rounded-lg border border-white/15 bg-[#0a0d12] px-3 py-2 text-sm text-white"><option value="amber">Amber · Solar Gold</option><option value="ocean">Ocean · Electric Blue</option><option value="forest">Forest · Emerald</option><option value="purple">Purple · Cosmic Violet</option><option value="ruby">Ruby · Crimson Pulse</option><option value="silver">Silver · Platinum Night</option></select><label htmlFor="hq-visual-style" className="mb-2 mt-4 block text-xs text-slate-400">Visual Style</label><select id="hq-visual-style" value={visualStyle} onChange={e => setVisualStyle(e.target.value)} className="w-full rounded-lg border border-white/15 bg-[#0a0d12] px-3 py-2 text-sm text-white"><option value="globe">Globe Signature</option><option value="wave">Wave Experience</option><option value="network">Global Network</option></select></div>}</div>
+        <div className="relative ml-auto"><button type="button" onClick={() => setSettingsOpen(open => !open)} aria-label="Settings" aria-expanded={settingsOpen} className="grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/5 text-xl text-slate-200 transition hover:border-[var(--theme-accent)]" title="Settings">⚙</button>{settingsOpen && <div className="absolute right-0 top-12 z-50 w-60 rounded-xl border border-white/15 bg-[#151a22] p-4 shadow-2xl"><h2 className="mb-3 text-sm font-semibold text-white">Settings</h2><label htmlFor="hq-theme" className="mb-2 block text-xs text-slate-400">Appearance · Theme</label><select id="hq-theme" value={theme} onChange={e => setTheme(e.target.value)} className="w-full rounded-lg border border-white/15 bg-[#0a0d12] px-3 py-2 text-sm text-white"><option value="amber">Amber · Solar Gold</option><option value="ocean">Ocean · Electric Blue</option><option value="forest">Forest · Emerald</option><option value="purple">Purple · Cosmic Violet</option><option value="ruby">Ruby · Crimson Pulse</option><option value="silver">Silver · Platinum Night</option></select><label htmlFor="hq-visual-style" className="mb-2 mt-4 block text-xs text-slate-400">Visual Style</label><select id="hq-visual-style" value={visualStyle} onChange={e => setVisualStyle(e.target.value)} className="w-full rounded-lg border border-white/15 bg-[#0a0d12] px-3 py-2 text-sm text-white"><option value="globe">Globe Signature</option><option value="wave">Wave Experience</option><option value="network">Global Network</option></select><div className="mt-4 border-t border-white/10 pt-3"><button type="button" onClick={() => void checkCatalogUpdates()} disabled={catalogUpdating} className="w-full rounded-lg border border-[var(--theme-accent)]/50 bg-white/5 px-3 py-2 text-sm text-white transition hover:bg-white/10 disabled:opacity-50">{catalogUpdating ? "Checking..." : "Check catalog updates"}</button>{catalogUpdateMessage && <p className="mt-2 text-xs text-slate-400">{catalogUpdateMessage}</p>}</div></div>}</div>
       </div>
     </header>
     <section className="mx-auto max-w-7xl px-6 pt-6">
