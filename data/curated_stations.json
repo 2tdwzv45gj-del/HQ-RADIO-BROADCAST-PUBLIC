@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-29T09:30:30.010525+00:00",
+  "updatedAt": "2026-12-29T09:42:39.520722+00:00",
   "count": 826,
   "stations": [
     {
@@ -22582,7 +22582,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://stream.vinylhits.dk/vinylmp3",
+      "streamUrl": "https://stream.vinylhits.dk/vinylmp3",
       "homepage": "https://vinylhits.dk/",
       "favicon": "https://www.radio.de/images/broadcasts/4b/fb/128106/1/c300.png",
       "votes": 67,
@@ -22597,7 +22597,7 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "MP3 stream endpoint tested directly: HTTP 200, audio/mpeg. Selected as a compatibility-oriented alternative; bitrate not confirmed. Previous AAC endpoint also returned HTTP 200.",
+      "reviewNotes": "HTTPS MP3 stream endpoint tested directly: HTTP 200, audio/mpeg. The endpoint delivered audio data; actual playback in the app remains to be verified.",
       "reviewedAt": "2026-12-29"
     },
     {
