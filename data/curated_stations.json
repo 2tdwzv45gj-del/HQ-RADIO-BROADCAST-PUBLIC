@@ -9479,7 +9479,7 @@
       ],
       "codecDeclared": "AAC",
       "bitrateDeclared": 48,
-      "streamUrl": "http://media-the.musicradio.com/HeartNorthLancsCumbria",
+      "streamUrl": "https://media-the.musicradio.com/HeartNorthLancsCumbria",
       "homepage": "http://www.heart.co.uk/northlancs/",
       "favicon": "http://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
       "votes": 2030,
@@ -9494,8 +9494,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T12:38:01.700Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/aac and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "e7205cd4-dc30-11e9-a8ba-52543be04c81",
@@ -18355,7 +18355,7 @@
       ],
       "codecDeclared": "AAC",
       "bitrateDeclared": 48,
-      "streamUrl": "http://media-the.musicradio.com/RadioXUK",
+      "streamUrl": "https://media-the.musicradio.com/RadioXUK",
       "homepage": "http://www.radiox.co.uk/",
       "favicon": "http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png",
       "votes": 5220,
@@ -18370,8 +18370,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T07:28:05.523Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/aac and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "e8c4dc8d-2f73-4779-b074-90eefb98b388",
@@ -18480,7 +18480,7 @@
       ],
       "codecDeclared": "AAC",
       "bitrateDeclared": 48,
-      "streamUrl": "http://media-the.musicradio.com/RadioXLondon",
+      "streamUrl": "https://media-the.musicradio.com/RadioXLondon",
       "homepage": "http://www.radiox.co.uk/",
       "favicon": "http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png",
       "votes": 1107,
@@ -18495,8 +18495,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T19:07:31.681Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/aac and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "961796d7-0601-11e8-ae97-52543be04c81",
@@ -18508,7 +18508,7 @@
       "genres": [],
       "codecDeclared": "AAC",
       "bitrateDeclared": 48,
-      "streamUrl": "http://media-the.musicradio.com/RadioXManchester",
+      "streamUrl": "https://media-the.musicradio.com/RadioXManchester",
       "homepage": "http://www.radiox.co.uk/",
       "favicon": "http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png",
       "votes": 4653,
@@ -18523,8 +18523,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T19:06:47.191Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/aac and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "59e30dda-64bf-11ea-be63-52543be04c81",
@@ -21189,7 +21189,7 @@
       ],
       "codecDeclared": "AAC",
       "bitrateDeclared": 48,
-      "streamUrl": "http://media-the.musicradio.com/SmoothEastMids",
+      "streamUrl": "https://media-the.musicradio.com/SmoothEastMids",
       "homepage": "http://www.smoothradio.com/",
       "favicon": "http://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png",
       "votes": 27206,
@@ -21204,8 +21204,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-13T21:16:21.209Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/aac and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "393224fb-a0a8-4685-ab4e-a5ced5c80d93",
