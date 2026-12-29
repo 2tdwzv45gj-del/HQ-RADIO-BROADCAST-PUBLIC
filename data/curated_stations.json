@@ -2800,7 +2800,7 @@
       "genres": [],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.90s90s.de/pop/mp3-192",
+      "streamUrl": "https://streams.90s90s.de/pop/mp3-192",
       "homepage": "",
       "favicon": "",
       "votes": 309,
@@ -2815,8 +2815,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T20:55:50.703Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "539a8e43-7b74-40d3-8b79-11ea1db69ee2",
@@ -2863,7 +2863,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.90s90s.de/rnb/mp3-192/",
+      "streamUrl": "https://streams.90s90s.de/rnb/mp3-192/",
       "homepage": "https://www.90s90s.de/",
       "favicon": "",
       "votes": 1419,
@@ -2878,8 +2878,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:11:40.778Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "9637a568-0601-11e8-ae97-52543be04c81",
@@ -2894,7 +2894,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.90s90s.de/boygroup/mp3-192/streams.90s90s.de/",
+      "streamUrl": "https://streams.90s90s.de/boygroup/mp3-192/streams.90s90s.de/",
       "homepage": "http://www.90s90s.de/",
       "favicon": "",
       "votes": 277,
@@ -2909,8 +2909,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:11:34.996Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "3be3c4dc-b41b-11e8-afe1-52543be04c81",
@@ -2924,7 +2924,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.90s90s.de/eurodance/mp3-128/radiode/",
+      "streamUrl": "https://streams.90s90s.de/eurodance/mp3-128/radiode/",
       "homepage": "",
       "favicon": "",
       "votes": 3551,
@@ -2939,8 +2939,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:11:33.346Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "b7e7bb7b-b41a-11e8-afe1-52543be04c81",
@@ -2954,7 +2954,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.90s90s.de/eurodance/mp3-192/radiode/",
+      "streamUrl": "https://streams.90s90s.de/eurodance/mp3-192/radiode/",
       "homepage": "",
       "favicon": "",
       "votes": 14334,
@@ -2969,8 +2969,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:11:04.219Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "7d9eda5c-b6cf-4792-92ed-f13fe79d0728",
@@ -3048,7 +3048,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.90s90s.de/grunge/mp3-192/",
+      "streamUrl": "https://streams.90s90s.de/grunge/mp3-192/",
       "homepage": "https://www.90s90s.de/radios/grunge",
       "favicon": "https://images.90s90s.de/files/2019-03/90s90s_grunge_1920x1080.png?h=&w=625",
       "votes": 2528,
@@ -3063,8 +3063,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:10:59.441Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "dbb11177-6f67-4de4-9a6c-15204901a906",
@@ -3078,7 +3078,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.90s90s.de/grunge/mp3-192/streams.90s90s.de/",
+      "streamUrl": "https://streams.90s90s.de/grunge/mp3-192/streams.90s90s.de/",
       "homepage": "https://www.90s90s.de/radios/grunge",
       "favicon": "",
       "votes": 353,
@@ -3093,8 +3093,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:11:42.308Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "b4ccd6f9-36da-4267-baaf-6ee5710421f6",
@@ -3137,7 +3137,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.90s90s.de/hiphop/mp3-192/streams.90s90s.de/",
+      "streamUrl": "https://streams.90s90s.de/hiphop/mp3-192/streams.90s90s.de/",
       "homepage": "https://www.90s90s.de/radios/hiphop-rap",
       "favicon": "http://aggregatorservice.loverad.io/wp-content/uploads/2018/10/90s90s_hiphoprap_600x600.png",
       "votes": 26736,
@@ -3152,8 +3152,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-13T21:20:18.335Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "80ae53c5-32ac-4009-9f35-4db9d8c2ecab",
@@ -3167,7 +3167,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.90s90s.de/hiphop/mp3-128/streams.90s90s.de/",
+      "streamUrl": "https://streams.90s90s.de/hiphop/mp3-128/streams.90s90s.de/",
       "homepage": "http://www.90s90s.de/",
       "favicon": "",
       "votes": 1264,
@@ -3182,8 +3182,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:11:43.787Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "9637a1b2-0601-11e8-ae97-52543be04c81",
@@ -3199,7 +3199,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.90s90s.de/pop/mp3-192/streams.90s90s.de/",
+      "streamUrl": "https://streams.90s90s.de/pop/mp3-192/streams.90s90s.de/",
       "homepage": "http://www.90s90s.de/",
       "favicon": "",
       "votes": 27954,
@@ -3214,8 +3214,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-13T21:20:09.904Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "fad19829-939d-45de-83a4-8b7fd7dc88e1",
@@ -3227,7 +3227,7 @@
       "genres": [],
       "codecDeclared": "AAC",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.90s90s.de/pop/aac-64/streams.90s90s.de/",
+      "streamUrl": "https://streams.90s90s.de/pop/aac-64/streams.90s90s.de/",
       "homepage": "https://www.90s90s.de/",
       "favicon": "http://aggregatorservice.loverad.io/wp-content/uploads/2018/10/90s90s_hits_600x600.png",
       "votes": 1428,
@@ -3242,8 +3242,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:11:08.314Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "c72d2bf3-51ca-4206-a313-4a914964092f",
@@ -3438,7 +3438,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.90s90s.de/techno/mp3-128/radiode/",
+      "streamUrl": "https://streams.90s90s.de/techno/mp3-128/radiode/",
       "homepage": "http://www.90s90s.de/",
       "favicon": "",
       "votes": 1747,
@@ -3453,8 +3453,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:11:24.398Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "0c9ddabb-b41c-11e8-afe1-52543be04c81",
@@ -3469,7 +3469,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.90s90s.de/techno/mp3-192/radiode/",
+      "streamUrl": "https://streams.90s90s.de/techno/mp3-192/radiode/",
       "homepage": "http://www.90s90s.de/",
       "favicon": "",
       "votes": 6250,
@@ -3484,8 +3484,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:10:53.543Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "bb3117fb-0513-4251-9135-ba9cdc730d41",
