@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-29T09:09:50.725300+00:00",
-  "count": 824,
+  "updatedAt": "2026-12-29T09:17:16.467147+00:00",
+  "count": 826,
   "stations": [
     {
       "id": "847ab878-67d8-49c1-9587-4098f3da3515",
@@ -26639,6 +26639,72 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "FM broadcaster; direct Icecast stream returned HTTP 200 and audio/mpeg. Bitrate not confirmed.",
       "reviewedAt": "2026-12-29T09:09:50.725297+00:00"
+    },
+    {
+      "id": "ae6b835f-baf5-4e74-a1f2-ed7277a8e5b3",
+      "name": "Rádio Beat",
+      "country": "Czech Republic",
+      "countryCode": "CZ",
+      "state": "Praha",
+      "language": "czech",
+      "genres": [
+        "classic rock",
+        "hard rock",
+        "heavy metal"
+      ],
+      "codecDeclared": "AAC",
+      "bitrateDeclared": 0,
+      "streamUrl": "https://stream.rcs.revma.com/3d47nqvb938uv",
+      "homepage": "https://www.radiobeat.cz/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": null
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Direct stream tested from Mac: HTTP 200, audio/aac. Bitrate not confirmed.",
+      "reviewedAt": "2026-12-29T09:17:16.466823+00:00"
+    },
+    {
+      "id": "0d3180e2-669a-4f64-a37d-1903b9d02669",
+      "name": "Deecibel Rock Radio",
+      "country": "Czech Republic",
+      "countryCode": "CZ",
+      "state": "",
+      "language": "czech",
+      "genres": [
+        "classic rock",
+        "hard rock",
+        "metal",
+        "punk",
+        "progressive rock"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 160,
+      "streamUrl": "https://stream.deecibel.com/rock",
+      "homepage": "https://www.deecibel.com/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": null
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Direct stream tested from Mac: HTTP 200, audio/mpeg. Declared bitrate 160 kbps.",
+      "reviewedAt": "2026-12-29T09:17:16.467144+00:00"
     }
   ]
 }
