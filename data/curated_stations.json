@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-29T09:22:52.396822+00:00",
+  "updatedAt": "2026-12-29T09:30:30.010525+00:00",
   "count": 826,
   "stations": [
     {
@@ -22580,9 +22580,9 @@
       "genres": [
         "2000s"
       ],
-      "codecDeclared": "AAC",
-      "bitrateDeclared": 128,
-      "streamUrl": "http://stream.vinylhits.dk/vinylaac",
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 0,
+      "streamUrl": "http://stream.vinylhits.dk/vinylmp3",
       "homepage": "https://vinylhits.dk/",
       "favicon": "https://www.radio.de/images/broadcasts/4b/fb/128106/1/c300.png",
       "votes": 67,
@@ -22597,8 +22597,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T21:07:30.540Z"
+      "reviewNotes": "MP3 stream endpoint tested directly: HTTP 200, audio/mpeg. Selected as a compatibility-oriented alternative; bitrate not confirmed. Previous AAC endpoint also returned HTTP 200.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "89d7bca7-76a0-43ce-8546-7028022b21e9",
