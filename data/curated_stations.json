@@ -1291,7 +1291,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://listen.181fm.com/181-80scountry_128k.mp3",
+      "streamUrl": "https://listen.181fm.com/181-80scountry_128k.mp3",
       "homepage": "http://www.181.fm/",
       "favicon": "http://www.181.fm/favicon.ico",
       "votes": 11382,
@@ -1306,8 +1306,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T10:47:52.226Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "9637d635-0601-11e8-ae97-52543be04c81",
@@ -1356,7 +1356,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://listen.181fm.com/181-90scountry_128k.mp3",
+      "streamUrl": "https://listen.181fm.com/181-90scountry_128k.mp3",
       "homepage": "http://www.181.fm/",
       "favicon": "http://www.181.fm/favicon.ico",
       "votes": 5753,
@@ -1371,8 +1371,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T13:01:49.304Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "9638ba96-0601-11e8-ae97-52543be04c81",
@@ -1387,7 +1387,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://listen.181fm.com/181-acidjazz_128k.mp3",
+      "streamUrl": "https://listen.181fm.com/181-acidjazz_128k.mp3",
       "homepage": "http://www.181.fm/",
       "favicon": "http://www.181.fm/favicon.ico",
       "votes": 858,
@@ -1402,8 +1402,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T18:33:14.381Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "960ddb70-0601-11e8-ae97-52543be04c81",
@@ -1449,7 +1449,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://listen.181fm.com/181-goodtime_128k.mp3",
+      "streamUrl": "https://listen.181fm.com/181-goodtime_128k.mp3",
       "homepage": "http://www.181.fm/",
       "favicon": "http://www.181.fm/favicon.ico",
       "votes": 1682,
@@ -1464,8 +1464,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T18:31:46.959Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "960d4889-0601-11e8-ae97-52543be04c81",
@@ -1480,7 +1480,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://listen.181fm.com/181-highway_128k.mp3",
+      "streamUrl": "https://listen.181fm.com/181-highway_128k.mp3",
       "homepage": "http://www.181.fm/",
       "favicon": "http://www.181.fm/favicon.ico",
       "votes": 20556,
@@ -1495,8 +1495,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T18:30:38.843Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "960d4bdc-0601-11e8-ae97-52543be04c81",
@@ -1546,7 +1546,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://listen.181fm.com/181-oldschool_128k.mp3",
+      "streamUrl": "https://listen.181fm.com/181-oldschool_128k.mp3",
       "homepage": "http://www.181.fm/",
       "favicon": "http://www.181.fm/favicon.ico",
       "votes": 56136,
@@ -1561,8 +1561,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-13T21:07:40.012Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "9627dc36-0601-11e8-ae97-52543be04c81",
@@ -1577,7 +1577,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://listen.181fm.com/181-70s_128k.mp3",
+      "streamUrl": "https://listen.181fm.com/181-70s_128k.mp3",
       "homepage": "http://www.181.fm/",
       "favicon": "http://www.181.fm/favicon.ico",
       "votes": 6294,
@@ -1592,8 +1592,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T18:31:04.526Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "9627dcf4-0601-11e8-ae97-52543be04c81",
@@ -1641,7 +1641,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://listen.181fm.com/181-eagle_128k.mp3",
+      "streamUrl": "https://listen.181fm.com/181-eagle_128k.mp3",
       "homepage": "http://www.181.fm/",
       "favicon": "http://www.181.fm/favicon.ico",
       "votes": 4690,
@@ -1656,8 +1656,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T18:30:57.842Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "962288c2-0601-11e8-ae97-52543be04c81",
@@ -1734,7 +1734,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://listen.181fm.com/181-blues_128k.mp3",
+      "streamUrl": "https://listen.181fm.com/181-blues_128k.mp3",
       "homepage": "http://www.181.fm/",
       "favicon": "http://www.181.fm/favicon.ico",
       "votes": 7516,
@@ -1749,8 +1749,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T18:30:48.812Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "e231378a-e6d1-11e9-a96c-52543be04c81",
