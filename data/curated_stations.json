@@ -14583,7 +14583,7 @@
       ],
       "codecDeclared": "AAC",
       "bitrateDeclared": 95,
-      "streamUrl": "http://icy.unitedradio.it/101Legend.aac",
+      "streamUrl": "https://icy.unitedradio.it/101Legend.aac",
       "homepage": "http://www.r101.it/",
       "favicon": "",
       "votes": 1264,
@@ -14598,8 +14598,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T21:14:23.447Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "960beb61-0601-11e8-ae97-52543be04c81",
@@ -14795,7 +14795,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://icy.unitedradio.it/105Dance90.mp3",
+      "streamUrl": "https://icy.unitedradio.it/105Dance90.mp3",
       "homepage": "http://www.105.net/sezioni/1281/105-dance-90",
       "favicon": "",
       "votes": 15989,
@@ -14810,8 +14810,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T12:59:39.179Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "961e7e8c-0601-11e8-ae97-52543be04c81",
@@ -14827,7 +14827,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://icy.unitedradio.it/105Zoo.mp3",
+      "streamUrl": "https://icy.unitedradio.it/105Zoo.mp3",
       "homepage": "http://www.105.net/",
       "favicon": "",
       "votes": 4681,
@@ -14842,8 +14842,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T21:14:55.702Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "986c5985-41d7-11ea-a95e-52543be04c81",
@@ -22645,7 +22645,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://icy.unitedradio.it/VirginRockClassics.mp3",
+      "streamUrl": "https://icy.unitedradio.it/VirginRockClassics.mp3",
       "homepage": "http://www.virginradio.it/sezioni/1219/virgin-radio-rock-classic",
       "favicon": "",
       "votes": 38011,
@@ -22660,8 +22660,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-13T21:30:04.847Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "9619ef9e-0601-11e8-ae97-52543be04c81",
@@ -22676,7 +22676,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://icy.unitedradio.it/VirginHardRock.mp3",
+      "streamUrl": "https://icy.unitedradio.it/VirginHardRock.mp3",
       "homepage": "http://www.virginradio.it/sezioni/1218/virgin-radio-hard-rock",
       "favicon": "",
       "votes": 10052,
@@ -22691,8 +22691,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T21:25:01.051Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "9619eb8a-0601-11e8-ae97-52543be04c81",
@@ -22739,7 +22739,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://icy.unitedradio.it/VirginRock70.mp3",
+      "streamUrl": "https://icy.unitedradio.it/VirginRock70.mp3",
       "homepage": "http://www.virginradio.it/sezioni/1162/virgin-radio-rock-70",
       "favicon": "",
       "votes": 13523,
@@ -22754,8 +22754,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T21:24:41.573Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "9619ed04-0601-11e8-ae97-52543be04c81",
@@ -22771,7 +22771,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://icy.unitedradio.it/VirginRock80.mp3",
+      "streamUrl": "https://icy.unitedradio.it/VirginRock80.mp3",
       "homepage": "http://www.virginradio.it/sezioni/1163/virgin-radio-rock-80",
       "favicon": "",
       "votes": 12224,
@@ -22786,8 +22786,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T21:24:45.773Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "27c3e080-2908-11e9-a80b-52543be04c81",
@@ -22803,7 +22803,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://icy.unitedradio.it/Virgin_03.mp3",
+      "streamUrl": "https://icy.unitedradio.it/Virgin_03.mp3",
       "homepage": "https://www.virginradio.it/sezioni/1992/virgin-radio-rock-90",
       "favicon": "",
       "votes": 3856,
@@ -22818,8 +22818,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T21:25:43.184Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "48ca9396-9e19-11e9-a787-52543be04c81",
@@ -22834,7 +22834,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://icy.unitedradio.it/Virgin_06.mp3",
+      "streamUrl": "https://icy.unitedradio.it/Virgin_06.mp3",
       "homepage": "https://www.virginradio.it/sezioni/2015/virgin-radio-rock-ballads",
       "favicon": "",
       "votes": 7398,
@@ -22849,8 +22849,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T21:26:04.340Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "a74911ec-f39c-46df-966b-cc0c6a049f94",
@@ -22898,7 +22898,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://icy.unitedradio.it/VirginRockParty.mp3",
+      "streamUrl": "https://icy.unitedradio.it/VirginRockParty.mp3",
       "homepage": "http://www.virginradio.it/sezioni/1240/virgin-radio-rock-party",
       "favicon": "",
       "votes": 3048,
@@ -22913,8 +22913,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T21:25:10.894Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "c1d4b62b-cb16-43ca-ae3a-41c2eb31b6e7",
