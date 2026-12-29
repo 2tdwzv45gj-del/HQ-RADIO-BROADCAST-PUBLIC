@@ -15317,7 +15317,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.radiobob.de/powermetal/mp3-192/streams.radiobob.de/",
+      "streamUrl": "https://streams.radiobob.de/powermetal/mp3-192/streams.radiobob.de/",
       "homepage": "https://www.radiobob.de/",
       "favicon": "https://www.radio.de/images/broadcasts/b2/37/185513/1/c300.png",
       "votes": 1363,
@@ -15332,8 +15332,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:24:43.319Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "22585394-5294-43c3-897e-ed9e7d480836",
@@ -15475,7 +15475,7 @@
       ],
       "codecDeclared": "AAC",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.radiobob.de/2000er/aac-64/mediaplayer/",
+      "streamUrl": "https://streams.radiobob.de/2000er/aac-64/mediaplayer/",
       "homepage": "https://www.radiobob.de/bobs-2000er-rock-stream",
       "favicon": "https://images.radiobob.de/files/streams/bob_stream-tile_2000er.jpg",
       "votes": 74,
@@ -15490,8 +15490,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:35:25.550Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "e5ef8210-7cea-49e5-b2ef-13db01df225f",
@@ -15507,7 +15507,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.radiobob.de/metalcore/mp3-192/streams.radiobob.de/",
+      "streamUrl": "https://streams.radiobob.de/metalcore/mp3-192/streams.radiobob.de/",
       "homepage": "https://www.radiobob.de/metalcore-stream",
       "favicon": "",
       "votes": 1436,
@@ -15522,8 +15522,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:34:46.570Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "9618ca06-0601-11e8-ae97-52543be04c81",
@@ -15538,7 +15538,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.radiobob.de/bob-alternative/mp3-192/streams.radiobob.de/",
+      "streamUrl": "https://streams.radiobob.de/bob-alternative/mp3-192/streams.radiobob.de/",
       "homepage": "http://www.radiobob.de/",
       "favicon": "",
       "votes": 5310,
@@ -15553,8 +15553,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:44:22.366Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "9618d137-0601-11e8-ae97-52543be04c81",
@@ -15569,7 +15569,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.radiobob.de/bob-bestofrock/mp3-192/streams.radiobob.de/",
+      "streamUrl": "https://streams.radiobob.de/bob-bestofrock/mp3-192/streams.radiobob.de/",
       "homepage": "http://www.radiobob.de/",
       "favicon": "",
       "votes": 3517,
@@ -15584,8 +15584,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:14:23.876Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "96186d61-0601-11e8-ae97-52543be04c81",
@@ -15601,7 +15601,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.radiobob.de/bob-grunge/mp3-192/streams.radiobob.de/",
+      "streamUrl": "https://streams.radiobob.de/bob-grunge/mp3-192/streams.radiobob.de/",
       "homepage": "http://www.radiobob.de/",
       "favicon": "",
       "votes": 697,
@@ -15616,8 +15616,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:45:39.830Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "9618c8c0-0601-11e8-ae97-52543be04c81",
@@ -15631,7 +15631,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.radiobob.de/bob-classicrock/mp3-192/streams.radiobob.de/",
+      "streamUrl": "https://streams.radiobob.de/bob-classicrock/mp3-192/streams.radiobob.de/",
       "homepage": "http://www.radiobob.de/",
       "favicon": "",
       "votes": 5094,
@@ -15646,8 +15646,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T12:33:21.817Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "45c7e4f0-a007-4e4a-a61c-d897d5ff7b29",
@@ -15661,7 +15661,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.radiobob.de/symphmetal/mp3-192/mediaplayer/",
+      "streamUrl": "https://streams.radiobob.de/symphmetal/mp3-192/mediaplayer/",
       "homepage": "http://www.radiobob.de/",
       "favicon": "",
       "votes": 1617,
@@ -15676,8 +15676,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:24:38.932Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "af9246d1-84fc-4f27-bf65-d805bd1d6a70",
