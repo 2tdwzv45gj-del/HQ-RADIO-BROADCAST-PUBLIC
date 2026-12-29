@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-13T11:18:08.557990+00:00",
-  "count": 821,
+  "updatedAt": "2026-12-29T09:09:50.725300+00:00",
+  "count": 824,
   "stations": [
     {
       "id": "847ab878-67d8-49c1-9587-4098f3da3515",
@@ -26543,6 +26543,102 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "Flusso HTTPS verificato dal Mac: redirect a HTTPS, HTTP 200, audio/mpeg, icy-br 128.",
       "reviewedAt": "2026-12-15T21:28:45.103516+00:00"
+    },
+    {
+      "id": "9f7a8229-8674-42c5-bd61-0f954ebaa62e",
+      "name": "Radio Rebelde FM",
+      "country": "Cuba",
+      "countryCode": "CU",
+      "state": "La Habana",
+      "language": "spanish",
+      "genres": [
+        "news",
+        "talk",
+        "music"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 64,
+      "streamUrl": "https://icecast.teveo.cu/zrXXWK9F",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": null
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "FM broadcaster; direct Icecast stream returned HTTP 200 and audio/mpeg.",
+      "reviewedAt": "2026-12-29T09:09:50.724516+00:00"
+    },
+    {
+      "id": "9d27fd5c-5bc3-40c8-af05-5b7cfaa1e10e",
+      "name": "Radio Progreso",
+      "country": "Cuba",
+      "countryCode": "CU",
+      "state": "La Habana",
+      "language": "spanish",
+      "genres": [
+        "music",
+        "culture",
+        "news"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 64,
+      "streamUrl": "https://icecast.teveo.cu/XjfW7qWN",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": null
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "FM broadcaster; direct Icecast stream returned HTTP 200 and audio/mpeg.",
+      "reviewedAt": "2026-12-29T09:09:50.725289+00:00"
+    },
+    {
+      "id": "d76988fd-00e9-4b55-a3e1-e88f345b0f40",
+      "name": "Radio Cadena Agramonte",
+      "country": "Cuba",
+      "countryCode": "CU",
+      "state": "Camagüey",
+      "language": "spanish",
+      "genres": [
+        "news",
+        "music",
+        "culture"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 0,
+      "streamUrl": "https://icecast.teveo.cu/j99xztkT",
+      "homepage": "",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": null
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "FM broadcaster; direct Icecast stream returned HTTP 200 and audio/mpeg. Bitrate not confirmed.",
+      "reviewedAt": "2026-12-29T09:09:50.725297+00:00"
     }
   ]
 }
