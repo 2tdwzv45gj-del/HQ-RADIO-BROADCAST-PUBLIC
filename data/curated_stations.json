@@ -6382,7 +6382,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3",
       "homepage": "https://www.cadenadial.com/",
       "favicon": "https://www.cadenadial.com/wp-content/uploads/2024/03/cropped-512x512_favicon_dial-180x180.png",
       "votes": 12515,
@@ -6397,8 +6397,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-13T21:08:38.107Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "3fd18c3f-8157-11e9-aa30-52543be04c81",
@@ -11654,7 +11654,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC",
       "homepage": "https://los40.com/",
       "favicon": "https://recursosweb.prisaradio.com/fotos/original/010002753887.png",
       "votes": 15540,
@@ -11669,8 +11669,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T07:31:49.479Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "b81c57c3-eb05-47ac-a0ea-eb01a6960cc4",
@@ -13149,7 +13149,7 @@
       ],
       "codecDeclared": "AAC+",
       "bitrateDeclared": 320,
-      "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100_AAC320.aac",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_100_AAC320.aac",
       "homepage": "https://www.novafm.com.au/melbourne",
       "favicon": "https://i.ibb.co/b2WSdxp/Brand-Tile-N100.png",
       "votes": 49,
@@ -13164,8 +13164,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T21:04:13.639Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "1eb0a70c-2cc1-11e9-a35e-52543be04c81",
@@ -14371,7 +14371,7 @@
       ],
       "codecDeclared": "AAC+",
       "bitrateDeclared": 96,
-      "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/Q_DANCEAAC.aac",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/Q_DANCEAAC.aac",
       "homepage": "https://www.q-dance.com/en/radio/",
       "favicon": "https://www.q-dance.com/favicon.ico",
       "votes": 224,
@@ -14386,8 +14386,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T21:29:37.303Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "aaa01e21-7df4-4735-b1b3-ebcce5d22c2b",
@@ -18266,7 +18266,7 @@
       "genres": [],
       "codecDeclared": "AAC+",
       "bitrateDeclared": 64,
-      "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/VERONICAAAC.aac",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/VERONICAAAC.aac",
       "homepage": "https://www.radioveronica.nl/",
       "favicon": "",
       "votes": 821,
@@ -18281,8 +18281,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T07:33:57.591Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "96135030-0601-11e8-ae97-52543be04c81",
@@ -20995,7 +20995,7 @@
       ],
       "codecDeclared": "AAC+",
       "bitrateDeclared": 320,
-      "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC320.aac",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC320.aac",
       "homepage": "https://smooth.com.au/station/smoothfm953",
       "favicon": "https://i.ibb.co/pPjxdHL/87942553-2883129141777223-4694288285457973248-n.jpg",
       "votes": 228,
@@ -21010,8 +21010,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T19:40:48.078Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "3e2183ea-6fa4-40ec-93b3-887ce68ae67a",
@@ -22243,7 +22243,7 @@
       ],
       "codecDeclared": "AAC+",
       "bitrateDeclared": 64,
-      "streamUrl": "http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_ROCK_S01AAC.aac",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_ROCK_S01AAC.aac",
       "homepage": "https://totallyradio.com.au/Rock",
       "favicon": "https://i.ibb.co/X4Wwcn2/Totally-Radio-Rock-qj8jjmigi7f6eerdvuo7e2wtp2otgopbg1unaq3fxc.jpg",
       "votes": 169,
@@ -22258,8 +22258,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:48:06.990Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "342a0e53-ab9b-11e9-88f4-52543be04c81",
