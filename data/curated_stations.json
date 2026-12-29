@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-29T09:42:39.520722+00:00",
+  "updatedAt": "2026-12-29T10:11:03.239962+00:00",
   "count": 826,
   "stations": [
     {
@@ -5485,8 +5485,8 @@
       "language": "german",
       "genres": [],
       "codecDeclared": "MP3",
-      "bitrateDeclared": 192,
-      "streamUrl": "http://stream02.iloveradio.de/iloveradio1.mp3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://stream.bigfm.de/deutschland/mp3-128/private",
       "homepage": "https://bigfm.de/",
       "favicon": "",
       "votes": 85,
@@ -5501,8 +5501,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T16:05:03.860Z"
+      "reviewNotes": "Official HTTPS MP3 endpoint tested: HTTP 200, audio/mpeg, audio data received. Actual playback in the app remains to be verified.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "5855ca57-ae57-4760-9cef-9b869b8ad2dc",
@@ -19864,7 +19864,7 @@
       ],
       "codecDeclared": "AAC",
       "bitrateDeclared": 64,
-      "streamUrl": "http://rockfm.cope.stream.flumotion.com/cope/rockfm/playlist.m3u8",
+      "streamUrl": "https://rockfm-cope.flumotion.com/v1/master/2155c069958489f2bec6bd6c09c194584c5ddf59/copeRockfmSSAI/playlist.m3u8",
       "homepage": "http://www.rockfm.fm/",
       "favicon": "https://www.rockfm.fm/estaticos/apple-touch-icon-192x192.png",
       "votes": 2888,
@@ -19879,8 +19879,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T07:32:03.501Z"
+      "reviewNotes": "HTTPS HLS playlist endpoint tested: HTTP 200, application/vnd.apple.mpegurl. Actual HLS playback in the app remains to be verified.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "d82775da-f080-44d2-8de0-0effb81db596",
@@ -24678,9 +24678,9 @@
       "genres": [
         "folk"
       ],
-      "codecDeclared": "UNKNOWN",
-      "bitrateDeclared": 964,
-      "streamUrl": "http://edge1.pink.rs:1935/radiopinkfta/pink61.smil/playlist.m3u8",
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 0,
+      "streamUrl": "https://edge9.pink.rs/pinkstream",
       "homepage": "http://www.pinkradio.rs/",
       "favicon": "http://www.pinkradio.rs/favicon.ico",
       "votes": 1753,
@@ -24694,7 +24694,9 @@
         "stability": null,
         "notes": null
       },
-      "reviewDecision": "KEEP"
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Alternative HTTPS endpoint tested: HTTP 200, audio/mpeg, audio data received. Actual playback in the app remains to be verified.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "ef10a866-78d9-4b7b-9e37-faec81cd4026",
