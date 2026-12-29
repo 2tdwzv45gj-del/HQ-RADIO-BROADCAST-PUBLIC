@@ -10598,9 +10598,9 @@
       "genres": [
         "international"
       ],
-      "codecDeclared": "AAC+",
-      "bitrateDeclared": 64,
-      "streamUrl": "http://27793.live.streamtheworld.com:3690/JOY_FMAAC_SC",
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 0,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_FM.mp3",
       "homepage": "",
       "favicon": "",
       "votes": 2824,
@@ -10615,8 +10615,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T13:05:01.152Z"
+      "reviewNotes": "HTTPS MP3 endpoint tested: HTTP 200, audio/mpeg, audio data received. Actual in-app playback not yet verified.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "b6809aff-5118-408f-bb65-8405837b9382",
@@ -12526,9 +12526,9 @@
       "state": "",
       "language": "",
       "genres": [],
-      "codecDeclared": "AAC+",
-      "bitrateDeclared": 64,
-      "streamUrl": "http://22183.live.streamtheworld.com:3690/METRO_FMAAC_SC",
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 0,
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM.mp3",
       "homepage": "https://metrofm.com.tr/",
       "favicon": "https://metrofm.com.tr/favicon.ico",
       "votes": 12264,
@@ -12543,8 +12543,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-13T21:04:42.738Z"
+      "reviewNotes": "HTTPS MP3 endpoint tested: HTTP 200, audio/mpeg, audio data received. Actual in-app playback not yet verified.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "9d4aa07b-f080-4d6c-87e8-15c080c72dd2",
