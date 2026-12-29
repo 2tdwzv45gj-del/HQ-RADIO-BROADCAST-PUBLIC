@@ -1999,7 +1999,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.80s80s.de/web/mp3-192/streams.80s80s.de/",
+      "streamUrl": "https://streams.80s80s.de/web/mp3-192/streams.80s80s.de/",
       "homepage": "http://80s80s.de/",
       "favicon": "",
       "votes": 29854,
@@ -2014,8 +2014,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-13T21:25:51.817Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "5d54134c-718d-11e9-af37-52543be04c81",
@@ -2027,7 +2027,7 @@
       "genres": [],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.80s80s.de/party/mp3-192/streams.80s80s.de/",
+      "streamUrl": "https://streams.80s80s.de/party/mp3-192/streams.80s80s.de/",
       "homepage": "",
       "favicon": "",
       "votes": 679,
@@ -2042,8 +2042,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:07:49.068Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "5f8eb10a-52d8-45ac-a388-b6bbed7eddca",
@@ -2115,7 +2115,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.80s80s.de/darkwave/mp3-192",
+      "streamUrl": "https://streams.80s80s.de/darkwave/mp3-192",
       "homepage": "https://www.80s80s.de/",
       "favicon": "",
       "votes": 811,
@@ -2130,8 +2130,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:07:35.050Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "b25e0078-9931-4fe0-aa75-e8db63726e0e",
@@ -2147,7 +2147,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.80s80s.de/deutsch/mp3-192/streams.80s80s.de/",
+      "streamUrl": "https://streams.80s80s.de/deutsch/mp3-192/streams.80s80s.de/",
       "homepage": "https://www.80s80s.de/80s80s-deutsch",
       "favicon": "https://cdn-profiles.tunein.com/s310070/images/bannerx.jpg",
       "votes": 651,
@@ -2162,8 +2162,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:09:36.887Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "d42b13b7-4f41-42dd-817b-492b2a21fd8c",
@@ -2274,7 +2274,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.80s80s.de/italohits/mp3-192/streams.80s80s.de/",
+      "streamUrl": "https://streams.80s80s.de/italohits/mp3-192/streams.80s80s.de/",
       "homepage": "http://80s80s.de/",
       "favicon": "",
       "votes": 3614,
@@ -2289,8 +2289,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:08:15.401Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "01dafc3f-cb9c-4280-9fc9-25013b490445",
@@ -2339,7 +2339,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.80s80s.de/love/mp3-192/streams.80s80s.de/",
+      "streamUrl": "https://streams.80s80s.de/love/mp3-192/streams.80s80s.de/",
       "homepage": "http://www.80s80s.de/",
       "favicon": "",
       "votes": 5412,
@@ -2354,8 +2354,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:07:05.863Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "73273788-b236-4569-89a8-72c87423524e",
@@ -2409,7 +2409,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.80s80s.de/neo/mp3-192/",
+      "streamUrl": "https://streams.80s80s.de/neo/mp3-192/",
       "homepage": "https://www.80s80s.de/80s80s-neo",
       "favicon": "https://cdn-profiles.tunein.com/s321309/images/logog.png?t=1",
       "votes": 154,
@@ -2424,8 +2424,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:09:21.981Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "29bd94b4-9376-48d6-8758-1516395b14f9",
@@ -2619,7 +2619,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.80s80s.de/summerhits/mp3-192/streams.80s80s.de/",
+      "streamUrl": "https://streams.80s80s.de/summerhits/mp3-192/streams.80s80s.de/",
       "homepage": "https://www.80s80s.de/80s80s-summer",
       "favicon": "",
       "votes": 345,
@@ -2634,8 +2634,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:08:36.437Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "48c35e4f-af24-4beb-8d89-1f703faae4c0",
@@ -2683,7 +2683,7 @@
       "genres": [],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://streams.80s80s.de/yachtrock/mp3-192/streams.80s80s.de/",
+      "streamUrl": "https://streams.80s80s.de/yachtrock/mp3-192/streams.80s80s.de/",
       "homepage": "https://www.80s80s.de/",
       "favicon": "",
       "votes": 16,
@@ -2698,8 +2698,8 @@
         "notes": null
       },
       "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:08:40.918Z"
+      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/mpeg and audio data received; in-app playback verification pending.",
+      "reviewedAt": "2026-12-29"
     },
     {
       "id": "65908a60-3a4c-4d8c-b66c-d8eb96faefc6",
