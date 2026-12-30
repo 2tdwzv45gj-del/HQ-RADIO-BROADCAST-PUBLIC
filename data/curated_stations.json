@@ -137,7 +137,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://18853.live.streamtheworld.com:3690/977_HITS_SC",
+      "streamUrl": "https://18853.live.streamtheworld.com:443/977_HITS_SC",
       "homepage": "http://www.977music.com/",
       "favicon": "",
       "votes": 55377,
@@ -149,7 +149,7 @@
         "measuredCodec": null,
         "measuredBitrate": null,
         "stability": null,
-        "notes": null
+        "notes": "Endpoint HTTPS testato da curl su Mac il 30/12/2026: risposta HTTP 200 o 206, content-type audio/mpeg e dati audio ricevuti. Ascolto manuale nell'app ancora da confermare."
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
@@ -11042,7 +11042,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 160,
-      "streamUrl": "http://www.ednixon.com:8120/stream",
+      "streamUrl": "https://kxlu.streamguys1.com/kxlu-hi",
       "homepage": "http://kxlu.com/",
       "favicon": "https://kxlu.com/wp-content/uploads/2019/02/kxlusplatblack-125x125.png",
       "votes": 671,
@@ -11054,7 +11054,7 @@
         "measuredCodec": null,
         "measuredBitrate": null,
         "stability": null,
-        "notes": null
+        "notes": "Endpoint HTTPS testato da curl su Mac il 30/12/2026: risposta HTTP 200 o 206, content-type audio/mpeg e dati audio ricevuti. Ascolto manuale nell'app ancora da confermare."
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
@@ -11700,9 +11700,9 @@
     {
       "id": "c685c086-b716-4edd-b313-d4a7baf1084c",
       "name": "LOVE FM: All you need is Love",
-      "country": "The United States Of America",
-      "countryCode": "US",
-      "state": "",
+      "country": "Mexico",
+      "countryCode": "MX",
+      "state": "Veracruz",
       "language": "",
       "genres": [],
       "codecDeclared": "AAC",
@@ -12171,7 +12171,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://us2.internet-radio.com:8443/stream",
+      "streamUrl": "https://us2.internet-radio.com/proxy/megatoncafe?mp=/stream",
       "homepage": "https://www.megatoncaferadio.com/",
       "favicon": "https://static.wixstatic.com/media/ccae7c_0dc62a27920d4e1d9b6037ce83c85517.gif/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/ccae7c_0dc62a27920d4e1d9b6037ce83c85517.gif",
       "votes": 130,
@@ -12183,7 +12183,7 @@
         "measuredCodec": null,
         "measuredBitrate": null,
         "stability": null,
-        "notes": null
+        "notes": "Endpoint HTTPS testato da curl su Mac il 30/12/2026: risposta HTTP 200 o 206, content-type audio/mpeg e dati audio ricevuti. Ascolto manuale nell'app ancora da confermare."
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
@@ -19827,9 +19827,9 @@
     {
       "id": "204b0d57-2c17-11e8-91bf-52543be04c81",
       "name": "Rockabilly-radio.net",
-      "country": "The United States Of America",
-      "countryCode": "US",
-      "state": "",
+      "country": "The United Kingdom Of Great Britain And Northern Ireland",
+      "countryCode": "GB",
+      "state": "England",
       "language": "",
       "genres": [
         "rockabilly"
@@ -21757,7 +21757,7 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 128,
-      "streamUrl": "http://158.69.114.190:8065/;",
+      "streamUrl": "https://ssl.nexuscast.com:9044/;",
       "homepage": "http://www.thebig80sstation.com/",
       "favicon": "",
       "votes": 26037,
@@ -21769,7 +21769,7 @@
         "measuredCodec": null,
         "measuredBitrate": null,
         "stability": null,
-        "notes": null
+        "notes": "Endpoint HTTPS testato da curl su Mac il 30/12/2026: risposta HTTP 200 o 206, content-type audio/mpeg e dati audio ricevuti. Ascolto manuale nell'app ancora da confermare."
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
@@ -23458,11 +23458,11 @@
       ],
       "codecDeclared": "MP3",
       "bitrateDeclared": 0,
-      "streamUrl": "http://patmos.cdnstream.com:9300/live",
+      "streamUrl": "https://free.rcast.net/14572",
       "homepage": "https://www.radiofreebrooklyn.org/",
       "favicon": "",
       "votes": 0,
-      "lastCheckOk": false,
+      "lastCheckOk": true,
       "qualityClass": "UNVERIFIED",
       "audioVerification": {
         "status": "NOT_TESTED",
@@ -23470,7 +23470,7 @@
         "measuredCodec": null,
         "measuredBitrate": null,
         "stability": null,
-        "notes": "Ascoltata e approvata manualmente dall'utente; verifica automatica non eseguita."
+        "notes": "Endpoint HTTPS testato da curl su Mac il 30/12/2026: risposta HTTP 200 o 206, content-type audio/mpeg e dati audio ricevuti. Ascolto manuale nell'app ancora da confermare."
       },
       "rescanBatch": "rescan-2026-10-27",
       "reviewDecision": "KEEP"
