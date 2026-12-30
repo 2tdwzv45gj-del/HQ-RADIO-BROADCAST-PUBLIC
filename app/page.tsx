@@ -38,6 +38,12 @@ const COUNTRY_CODES: Record<string, string> = {
   "The United States Of America":"US", "Türkiye":"TR",
   "US Virgin Islands":"VI", "Ukraine":"UA", "Uruguay":"UY"
 };
+const normalizeCountryFilter = (country: string) => ({
+  "The United Kingdom Of Great Britain And Northern Ireland": "UK",
+  "The United States Of America": "United States",
+  "The Netherlands": "Netherlands"
+}[country.trim()] || country.trim());
+
 const countryFlag = (country: string, registeredCode = "") => {
   const code = registeredCode || COUNTRY_CODES[country.trim()];
   if (!/^[A-Z]{2}$/i.test(code)) return "";
@@ -290,7 +296,7 @@ export default function Home() {
   const [libraryQuery, setLibraryQuery] = useState("");
   const [country, setCountry] = useState("All countries");
   const [quality, setQuality] = useState("All streams");
-  const countries = useMemo(() => Array.from(new Set(stations.map(s => s.country).filter(Boolean))).sort(), [stations]);
+  const countries = useMemo(() => Array.from(new Set(stations.map(s => normalizeCountryFilter(s.country)).filter(Boolean))).sort(), [stations]);
   const genres = ["All stations", "Rock", "Metal", "Hard Rock", "Alternative", "Pop", "Dance / EDM", "House", "Techno", "Trance", "Jazz", "Blues", "Ambient", "Lounge / Chillout", "Hip Hop / Rap", "Reggae", "Soul / Funk", "Country", "Folk", "Sport"];
 
   useEffect(() => {
@@ -413,7 +419,7 @@ export default function Home() {
     const normalizedTags = normalizeGenre(s.tags || "");
     const aliases = genreAliases[genre] || [genre.toLowerCase()];
     const matchesGenre = genre === "All stations" || aliases.some(alias => normalizedTags.includes(normalizeGenre(alias)));
-    const matchesCountry = country === "All countries" || s.country === country;
+    const matchesCountry = country === "All countries" || normalizeCountryFilter(s.country) === country;
     const codec = (s.codec || "").toUpperCase();
     const minBitrate = codec === "AAC" ? 128 : 192;
     const matchesQuality = quality === "All streams" || s.bitrate >= minBitrate;
