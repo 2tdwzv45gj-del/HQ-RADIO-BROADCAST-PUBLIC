@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Review Lab",
   "updatedAt": "2026-12-30T09:49:20Z",
-  "count": 833,
+  "count": 827,
   "stations": [
     {
       "id": "847ab878-67d8-49c1-9587-4098f3da3515",
@@ -1147,39 +1147,6 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "",
       "reviewedAt": "2026-10-13T12:04:42.770Z"
-    },
-    {
-      "id": "2e6fabb2-9a10-4b2a-91ae-25a7d535e247",
-      "name": "102.7 KIIS FM Los Angeles",
-      "country": "The United States Of America",
-      "countryCode": "US",
-      "state": "Los Angeles, California",
-      "language": "english",
-      "genres": [
-        "hits",
-        "hot adult contemporary",
-        "pop",
-        "top 40"
-      ],
-      "codecDeclared": "AAC",
-      "bitrateDeclared": 0,
-      "streamUrl": "https://stream.revma.ihrhls.com/zc185",
-      "homepage": "https://kiisfm.iheart.com/",
-      "favicon": "https://i.iheart.com/v3/re/assets.brands/61d4a04fc786e58c38995162?ops=gravity(%22center%22),contain(360,360)&quality=80",
-      "votes": 1427,
-      "lastCheckOk": true,
-      "qualityClass": "UNVERIFIED",
-      "audioVerification": {
-        "status": "NOT_TESTED",
-        "checkedAt": null,
-        "measuredCodec": null,
-        "measuredBitrate": null,
-        "stability": null,
-        "notes": null
-      },
-      "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-14T10:45:02.481Z"
     },
     {
       "id": "2bb9dbf2-15e1-42c5-b876-e7c351d31668",
@@ -3001,40 +2968,6 @@
       "reviewedAt": "2026-10-15T17:11:37.875Z"
     },
     {
-      "id": "5a8f1e54-032a-49e5-95ab-44a0ef6b1ca1",
-      "name": "90s90s Eurodance",
-      "country": "Germany",
-      "countryCode": "DE",
-      "state": "Kielce",
-      "language": "deutch",
-      "genres": [
-        "90s dance",
-        "club dance",
-        "dj",
-        "eurodance",
-        "trance"
-      ],
-      "codecDeclared": "MP3",
-      "bitrateDeclared": 0,
-      "streamUrl": "https://streams.90s90s.de/eurodance/mp3-192/streams.90s90s.de/",
-      "homepage": "http://www.90s90s.de/",
-      "favicon": "https://agginfo.quantumcast.cloud/m/rc/branding/8b4ce81f-3d7a-44bb-b7fc-41357d5a2fc7/90s90s_dance_110x110.png",
-      "votes": 9,
-      "lastCheckOk": true,
-      "qualityClass": "UNVERIFIED",
-      "audioVerification": {
-        "status": "NOT_TESTED",
-        "checkedAt": null,
-        "measuredCodec": null,
-        "measuredBitrate": null,
-        "stability": null,
-        "notes": null
-      },
-      "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:11:01.997Z"
-    },
-    {
       "id": "40819a21-3b7e-11ea-8dd7-52543be04c81",
       "name": "90s90s Grunge",
       "country": "Germany",
@@ -3052,36 +2985,6 @@
       "homepage": "https://www.90s90s.de/radios/grunge",
       "favicon": "https://images.90s90s.de/files/2019-03/90s90s_grunge_1920x1080.png?h=&w=625",
       "votes": 2528,
-      "lastCheckOk": true,
-      "qualityClass": "UNVERIFIED",
-      "audioVerification": {
-        "status": "NOT_TESTED",
-        "checkedAt": null,
-        "measuredCodec": null,
-        "measuredBitrate": null,
-        "stability": null,
-        "notes": null
-      },
-      "reviewDecision": "KEEP",
-      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
-      "reviewedAt": "2026-12-29"
-    },
-    {
-      "id": "dbb11177-6f67-4de4-9a6c-15204901a906",
-      "name": "90s90s Grunge",
-      "country": "Germany",
-      "countryCode": "DE",
-      "state": "",
-      "language": "english",
-      "genres": [
-        "grunge"
-      ],
-      "codecDeclared": "MP3",
-      "bitrateDeclared": 0,
-      "streamUrl": "https://streams.90s90s.de/grunge/mp3-192/streams.90s90s.de/",
-      "homepage": "https://www.90s90s.de/radios/grunge",
-      "favicon": "",
-      "votes": 353,
       "lastCheckOk": true,
       "qualityClass": "UNVERIFIED",
       "audioVerification": {
@@ -3141,36 +3044,6 @@
       "homepage": "https://www.90s90s.de/radios/hiphop-rap",
       "favicon": "http://aggregatorservice.loverad.io/wp-content/uploads/2018/10/90s90s_hiphoprap_600x600.png",
       "votes": 26736,
-      "lastCheckOk": true,
-      "qualityClass": "UNVERIFIED",
-      "audioVerification": {
-        "status": "NOT_TESTED",
-        "checkedAt": null,
-        "measuredCodec": null,
-        "measuredBitrate": null,
-        "stability": null,
-        "notes": null
-      },
-      "reviewDecision": "KEEP",
-      "reviewNotes": "HTTPS endpoint tested: HTTP 200, valid audio MIME and audio data received; in-app playback verification pending.",
-      "reviewedAt": "2026-12-29"
-    },
-    {
-      "id": "80ae53c5-32ac-4009-9f35-4db9d8c2ecab",
-      "name": "90s90s HipHop & Rap",
-      "country": "Germany",
-      "countryCode": "DE",
-      "state": "",
-      "language": "",
-      "genres": [
-        "rap"
-      ],
-      "codecDeclared": "MP3",
-      "bitrateDeclared": 0,
-      "streamUrl": "https://streams.90s90s.de/hiphop/mp3-128/streams.90s90s.de/",
-      "homepage": "http://www.90s90s.de/",
-      "favicon": "",
-      "votes": 1264,
       "lastCheckOk": true,
       "qualityClass": "UNVERIFIED",
       "audioVerification": {
@@ -8578,34 +8451,6 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "",
       "reviewedAt": "2026-10-15T17:21:52.464Z"
-    },
-    {
-      "id": "63833488-c6dc-4605-88ba-e27a61fc1c0a",
-      "name": "Flux FM",
-      "country": "Germany",
-      "countryCode": "DE",
-      "state": "Berlin",
-      "language": "",
-      "genres": [],
-      "codecDeclared": "MP3",
-      "bitrateDeclared": 0,
-      "streamUrl": "https://fluxfm.streamabc.net/flx-fluxfmberlin-mp3-128-5859035?sABC=69n71170%230%23759014699s404754o2p8p1q4q62r578p%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1772556656",
-      "homepage": "https://www.fluxfm.de/",
-      "favicon": "",
-      "votes": 6,
-      "lastCheckOk": true,
-      "qualityClass": "UNVERIFIED",
-      "audioVerification": {
-        "status": "NOT_TESTED",
-        "checkedAt": null,
-        "measuredCodec": null,
-        "measuredBitrate": null,
-        "stability": null,
-        "notes": null
-      },
-      "reviewDecision": "KEEP",
-      "reviewNotes": "",
-      "reviewedAt": "2026-10-15T17:22:15.608Z"
     },
     {
       "id": "590105d8-c5f5-11e9-8502-52543be04c81",
@@ -18341,37 +18186,6 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "",
       "reviewedAt": "2026-10-16T18:19:33.346Z"
-    },
-    {
-      "id": "9617bbd8-0601-11e8-ae97-52543be04c81",
-      "name": "Radio X",
-      "country": "The United Kingdom Of Great Britain And Northern Ireland",
-      "countryCode": "GB",
-      "state": "",
-      "language": "english",
-      "genres": [
-        "indie",
-        "pop"
-      ],
-      "codecDeclared": "AAC",
-      "bitrateDeclared": 48,
-      "streamUrl": "https://media-the.musicradio.com/RadioXUK",
-      "homepage": "http://www.radiox.co.uk/",
-      "favicon": "http://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png",
-      "votes": 5220,
-      "lastCheckOk": true,
-      "qualityClass": "UNVERIFIED",
-      "audioVerification": {
-        "status": "NOT_TESTED",
-        "checkedAt": null,
-        "measuredCodec": null,
-        "measuredBitrate": null,
-        "stability": null,
-        "notes": null
-      },
-      "reviewDecision": "KEEP",
-      "reviewNotes": "HTTPS endpoint tested: HTTP 200, audio/aac and audio data received; in-app playback verification pending.",
-      "reviewedAt": "2026-12-29"
     },
     {
       "id": "e8c4dc8d-2f73-4779-b074-90eefb98b388",
