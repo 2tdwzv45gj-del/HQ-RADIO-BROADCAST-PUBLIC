@@ -2,7 +2,7 @@
   "version": 1,
   "source": "Review Lab",
   "updatedAt": "2026-12-30T09:49:20Z",
-  "count": 827,
+  "count": 828,
   "stations": [
     {
       "id": "847ab878-67d8-49c1-9587-4098f3da3515",
@@ -26529,6 +26529,39 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "Canale Best of Rock.FM dedicato ai Rammstein e ai loro progetti. Stream MP3 256 kbps verificato tecnicamente.",
       "reviewedAt": "2026-12-30T09:49:20Z"
+    },
+    {
+      "id": "c0ed6781-e56b-47fc-94f6-5e4f7e5ea835",
+      "name": "Northern Metal Radio Extreme",
+      "country": "Sweden",
+      "countryCode": "SE",
+      "state": "",
+      "language": "",
+      "genres": [
+        "black metal",
+        "death metal",
+        "doom metal",
+        "extreme metal"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 320,
+      "streamUrl": "https://s2.free-shoutcast.com/stream/18092",
+      "homepage": "https://www.northernmetalradio.com/station/northern-metal-radio-extreme/",
+      "favicon": "https://usercontent.one/wp/www.northernmetalradio.com/wp-content/uploads/2021/08/cropped-northern-metal-hand-12-1-180x180.png?media=1686508177",
+      "votes": 163,
+      "lastCheckOk": true,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Stream HTTPS raggiungibile; riproduzione effettiva nell'app da confermare."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Canale ufficiale distinto da Northern Metal Radio. Fonte ufficiale: sito Northern Metal Radio.",
+      "reviewedAt": "2026-12-30T11:01:45.821Z"
     }
   ]
 }
