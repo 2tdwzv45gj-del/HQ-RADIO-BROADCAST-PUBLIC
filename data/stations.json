@@ -168,22 +168,6 @@
       "verification": "unverified"
     },
     {
-      "id": "manual-eae07c00-be19-4771-9540-12a48699f295",
-      "name": "Radio Coast.com",
-      "country": "The United States Of America",
-      "countryCode": "",
-      "genres": [
-        "Easy listening,chillout"
-      ],
-      "codec": "",
-      "bitrate": 0,
-      "streamUrl": "http://209.133.221.250:8157/stream",
-      "homepage": "https://radiocoast.com/?utm_source=chatgpt.com",
-      "favicon": "https://www.google.com/s2/favicons?domain_url=https%3A%2F%2Fradiocoast.com%2F%3Futm_source%3Dchatgpt.com&sz=128",
-      "source": "manual",
-      "verification": "unverified"
-    },
-    {
       "id": "manual-c8551327-0750-4de2-b826-c06f4b58eddc",
       "name": "KNES Texas",
       "country": "The United States Of America",
