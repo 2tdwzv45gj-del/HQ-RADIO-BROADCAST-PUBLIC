@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-30T09:49:20Z",
-  "count": 828,
+  "updatedAt": "2026-12-30T11:20:30.649272+00:00",
+  "count": 835,
   "stations": [
     {
       "id": "847ab878-67d8-49c1-9587-4098f3da3515",
@@ -26562,6 +26562,207 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "Canale ufficiale distinto da Northern Metal Radio. Fonte ufficiale: sito Northern Metal Radio.",
       "reviewedAt": "2026-12-30T11:01:45.821Z"
+    },
+    {
+      "id": "3f558d3a-4abc-4b67-9e33-fc51aa8957ca",
+      "name": "Radio Rock",
+      "country": "Finland",
+      "countryCode": "FI",
+      "language": "Finnish",
+      "genres": [
+        "rock",
+        "hard rock",
+        "heavy metal",
+        "alternative rock"
+      ],
+      "codecDeclared": "AAC",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist.m3u8",
+      "homepage": "https://www.supla.fi/radiorock",
+      "lastCheckOk": true,
+      "reviewNotes": "Stream HLS pubblicato da directory radio; playlist raggiungibile. Riproduzione da confermare nell'app.",
+      "state": "",
+      "votes": 0,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "notes": "Riproduzione effettiva non ancora confermata nell'app."
+      },
+      "reviewDecision": "KEEP",
+      "reviewedAt": "2026-12-30T11:20:30.649272+00:00"
+    },
+    {
+      "id": "7ef4b8aa-b6ec-4b08-940a-31ab079139c9",
+      "name": "Radio Rock Metal",
+      "country": "Finland",
+      "countryCode": "FI",
+      "language": "Finnish",
+      "genres": [
+        "metal",
+        "heavy metal",
+        "metalcore",
+        "hard rock"
+      ],
+      "codecDeclared": "AAC",
+      "bitrateDeclared": null,
+      "streamUrl": "https://ext-stream-pl03.nm-elemental.nelonenmedia.fi/a/v1/manifest/3d6abdb5591f08900cb040536f41dd5f29b64e7b/ext-stream-pl03/5f01c140-d4e5-497b-a0ad-18b71ff4d83d/0.m3u8",
+      "homepage": "https://www.supla.fi/",
+      "lastCheckOk": true,
+      "reviewNotes": "Playlist HLS e segmento MPEG-TS raggiungibili. Riproduzione da confermare nell'app.",
+      "state": "",
+      "votes": 0,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "notes": "Riproduzione effettiva non ancora confermata nell'app."
+      },
+      "reviewDecision": "KEEP",
+      "reviewedAt": "2026-12-30T11:20:30.649272+00:00"
+    },
+    {
+      "id": "e1bbce2b-16d2-4479-a7a6-cf0b38b82e22",
+      "name": "SuomiRock",
+      "country": "Finland",
+      "countryCode": "FI",
+      "language": "Finnish",
+      "genres": [
+        "finnish rock",
+        "rock",
+        "hard rock",
+        "metal"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://live-bauerfi.sharp-stream.com/fi_suomirock_128.mp3?direct=true",
+      "homepage": "https://www.supla.fi/",
+      "lastCheckOk": true,
+      "reviewNotes": "Endpoint audio/mpeg raggiungibile; riproduzione da confermare nell'app.",
+      "state": "",
+      "votes": 0,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "notes": "Riproduzione effettiva non ancora confermata nell'app."
+      },
+      "reviewDecision": "KEEP",
+      "reviewedAt": "2026-12-30T11:20:30.649272+00:00"
+    },
+    {
+      "id": "d2408243-a305-423e-9bb7-17866f122c43",
+      "name": "Radio Rock",
+      "country": "Norway",
+      "countryCode": "NO",
+      "language": "Norwegian",
+      "genres": [
+        "rock",
+        "hard rock",
+        "heavy metal",
+        "alternative rock"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": null,
+      "streamUrl": "https://live-bauerno.sharp-stream.com/radiorock_no_mp3",
+      "homepage": "https://radioplay.no/radio-rock/",
+      "lastCheckOk": true,
+      "reviewNotes": "Endpoint audio/mpeg raggiungibile; riproduzione da confermare nell'app.",
+      "state": "",
+      "votes": 0,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "notes": "Riproduzione effettiva non ancora confermata nell'app."
+      },
+      "reviewDecision": "KEEP",
+      "reviewedAt": "2026-12-30T11:20:30.649272+00:00"
+    },
+    {
+      "id": "1a116f19-589d-48b1-bdba-2c34ac66ce1d",
+      "name": "DistFM",
+      "country": "Sweden",
+      "countryCode": "SE",
+      "language": "Swedish",
+      "genres": [
+        "rock",
+        "hard rock",
+        "heavy metal",
+        "metal"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 192,
+      "streamUrl": "http://ams1.reliastream.com/proxy/distfmsam192?mp=/stream",
+      "homepage": "https://www.distfm.se/",
+      "lastCheckOk": true,
+      "reviewNotes": "Emittente e flusso documentati da fonti esterne; test locale inconcludente per problemi DNS/rete.",
+      "state": "",
+      "votes": 0,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "notes": "Riproduzione effettiva non ancora confermata nell'app."
+      },
+      "reviewDecision": "KEEP",
+      "reviewedAt": "2026-12-30T11:20:30.649272+00:00"
+    },
+    {
+      "id": "d6c4deb1-6aec-438e-a3f2-770379a94b52",
+      "name": "Rockklassiker",
+      "country": "Sweden",
+      "countryCode": "SE",
+      "language": "Swedish",
+      "genres": [
+        "classic rock",
+        "hard rock",
+        "heavy metal"
+      ],
+      "codecDeclared": "AAC",
+      "bitrateDeclared": 56,
+      "streamUrl": "https://live-bauerse-fm.sharp-stream.com/rockklassiker_instream_se_aacp",
+      "homepage": "https://www.radioplay.se/rockklassiker",
+      "lastCheckOk": true,
+      "reviewNotes": "Endpoint audio/aacp raggiungibile; riproduzione da confermare nell'app.",
+      "state": "",
+      "votes": 0,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "notes": "Riproduzione effettiva non ancora confermata nell'app."
+      },
+      "reviewDecision": "KEEP",
+      "reviewedAt": "2026-12-30T11:20:30.649272+00:00"
+    },
+    {
+      "id": "d13b41e5-bd16-4b27-bc40-f56adfb0d448",
+      "name": "Rockklassiker Hårdrock",
+      "country": "Sweden",
+      "countryCode": "SE",
+      "language": "Swedish",
+      "genres": [
+        "classic hard rock",
+        "hard rock",
+        "heavy metal"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://live-bauerse-fm.sharp-stream.com/rockklassiker_hardrock_mp3",
+      "homepage": "https://www.radioplay.se/rockklassiker",
+      "lastCheckOk": false,
+      "reviewNotes": "Canale Bauer distinto dedicato all'hard rock classico; test locale inconcludente per problemi DNS/rete e timeout.",
+      "state": "",
+      "votes": 0,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "notes": "Riproduzione effettiva non ancora confermata nell'app."
+      },
+      "reviewDecision": "KEEP",
+      "reviewedAt": "2026-12-30T11:20:30.649272+00:00"
     }
   ]
 }
