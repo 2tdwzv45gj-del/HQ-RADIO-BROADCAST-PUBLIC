@@ -35,8 +35,10 @@ const COUNTRY_CODES: Record<string, string> = {
   "The Netherlands":"NL", "The Republic Of Korea":"KR",
   "The Russian Federation":"RU",
   "The United Kingdom Of Great Britain And Northern Ireland":"GB",
-  "The United States Of America":"US", "Türkiye":"TR",
-  "US Virgin Islands":"VI", "Ukraine":"UA", "Uruguay":"UY"
+  "The United States Of America":"US",
+  "United States":"US", "USA":"US", "UK":"GB",
+  "Moldova":"MD", "The Republic Of Moldova":"MD",
+  "Türkiye":"TR", "US Virgin Islands":"VI", "Ukraine":"UA", "Uruguay":"UY"
 };
 const normalizeCountryFilter = (country: string) => ({
   "The United Kingdom Of Great Britain And Northern Ireland": "UK",
@@ -60,6 +62,8 @@ export default function Home() {
   const [libraryOpen, setLibraryOpen] = useState(false);
   const [favoritesOpen, setFavoritesOpen] = useState(false);
   const [filtersOpen, setFiltersOpen] = useState(false);
+  const [exploreMode, setExploreMode] = useState<"geography" | "genre" | "">("");
+  const [selectedContinent, setSelectedContinent] = useState("Europe");
   const [genre, setGenre] = useState("All stations");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -134,7 +138,7 @@ export default function Home() {
   const [catalogUpdating, setCatalogUpdating] = useState(false);
   const [catalogUpdateMessage, setCatalogUpdateMessage] = useState("");
   const [infoOpen, setInfoOpen] = useState(false);
-  const [visualStyle, setVisualStyle] = useState("globe");
+  const [visualStyle, setVisualStyle] = useState("cyber");
   const [visualStyleReady, setVisualStyleReady] = useState(false);
 
 
@@ -163,13 +167,17 @@ export default function Home() {
 
   useEffect(() => {
     const saved = window.localStorage.getItem("hq-radio-theme");
-    if (["amber", "ocean", "forest", "purple", "ruby", "silver"].includes(saved || "")) setTheme(saved!);
+    if (["amber", "midnight", "neon", "vinyl", "forest", "purple", "sunset", "graphite", "warm", "ocean", "ruby", "silver"].includes(saved || "")) setTheme(saved!);
     setThemeReady(true);
   }, []);
 
   useEffect(() => {
     const savedStyle = window.localStorage.getItem("hq-radio-visual-style");
-    if (savedStyle === "globe" || savedStyle === "wave" || savedStyle === "network") setVisualStyle(savedStyle);
+    const allowedStyles = [
+      "cyber", "vinyl", "studio", "cosmic", "tropical",
+      "underground", "jazz", "nature", "minimal", "retro"
+    ];
+    if (allowedStyles.includes(savedStyle || "")) setVisualStyle(savedStyle!);
     setVisualStyleReady(true);
   }, []);
 
@@ -180,6 +188,10 @@ export default function Home() {
   useEffect(() => {
     if (themeReady) window.localStorage.setItem("hq-radio-theme", theme);
   }, [theme, themeReady]);
+
+
+
+
 
   useEffect(() => {
     if (!currentStation || !playing) {
@@ -298,6 +310,34 @@ export default function Home() {
   const [quality, setQuality] = useState("All streams");
   const countries = useMemo(() => Array.from(new Set(stations.map(s => normalizeCountryFilter(s.country)).filter(Boolean))).sort(), [stations]);
   const genres = ["All stations", "Rock", "Metal", "Hard Rock", "Alternative", "Pop", "Dance / EDM", "House", "Techno", "Trance", "Jazz", "Blues", "Ambient", "Lounge / Chillout", "Hip Hop / Rap", "Reggae", "Soul / Funk", "Country", "Folk", "Sport"];
+
+  const continentCountries: Record<string, string[]> = {
+    "Europe": [
+      "Austria", "Azerbaijan", "Belgium", "Bulgaria", "Czechia", "Denmark",
+      "Estonia", "Finland", "France", "Germany", "Greece", "Hungary",
+      "Iceland", "Ireland", "Italy", "Latvia", "Lithuania", "Luxembourg",
+      "Netherlands", "Norway", "Poland", "Portugal", "Romania", "Serbia",
+      "Slovakia", "Slovenia", "Spain", "Sweden", "Switzerland",
+      "UK", "Ukraine", "The Republic Of Moldova", "The Russian Federation"
+    ],
+    "North America & Caribbean": [
+      "Canada", "United States", "Mexico", "Cuba", "Jamaica", "Curacao",
+      "Martinique", "The Dominican Republic", "US Virgin Islands",
+      "Honduras", "El Salvador"
+    ],
+    "South America": [
+      "Argentina", "Bolivarian Republic Of Venezuela", "Brazil", "Chile",
+      "Colombia", "Ecuador", "Peru", "Uruguay",
+      "The Falkland Islands Malvinas"
+    ],
+    "Asia": [
+      "India", "Japan", "Thailand", "Türkiye", "The Republic Of Korea"
+    ],
+    "Africa": ["Morocco", "Nigeria", "South Africa"],
+    "Oceania": [
+      "Australia", "New Zealand", "The Marshall Islands"
+    ]
+  };
 
   useEffect(() => {
     fetch("/api/logos")
@@ -617,9 +657,214 @@ export default function Home() {
 
 
 
-  const themeColors = { amber: { background: "#0a0d12", accent: "#fcd34d", soft: "#fde68a" }, ocean: { background: "#071521", accent: "#22d3ee", soft: "#a5f3fc" }, forest: { background: "#0b1711", accent: "#4ade80", soft: "#bbf7d0" }, purple: { background: "#160d26", accent: "#c084fc", soft: "#e9d5ff" }, ruby: { background: "#260d15", accent: "#fb7185", soft: "#fecdd3" }, silver: { background: "#16191e", accent: "#d1d5db", soft: "#f3f4f6" } }[theme as "amber" | "ocean" | "forest" | "purple" | "ruby" | "silver"];
+  const themePresets: Record<string, { label: string; background: string; accent: string; soft: string; backgroundImage: string; swatch: string }> = {
+    amber: {
+      label: "Solar Amber", background: "#0a0d12", accent: "#fcd34d", soft: "#fde68a",
+      backgroundImage: "radial-gradient(ellipse at 80% 10%, #76501d55, transparent 42%), linear-gradient(145deg, #0a0d12, #17130c 65%, #090b10)",
+      swatch: "linear-gradient(135deg,#17130c,#fcd34d)"
+    },
+    midnight: {
+      label: "Midnight Ocean", background: "#071521", accent: "#38bdf8", soft: "#bae6fd",
+      backgroundImage: "radial-gradient(ellipse at 80% 0%, #07598566, transparent 48%), radial-gradient(ellipse at 10% 85%, #17255488, transparent 45%), linear-gradient(145deg,#030712,#071521 55%,#0c1e35)",
+      swatch: "linear-gradient(135deg,#030712,#075985)"
+    },
+    neon: {
+      label: "Neon Club", background: "#10091b", accent: "#e879f9", soft: "#f5d0fe",
+      backgroundImage: "radial-gradient(ellipse at 85% 12%, #a21caf66, transparent 40%), radial-gradient(ellipse at 5% 90%, #4c1d9566, transparent 42%), linear-gradient(145deg,#090611,#180b26)",
+      swatch: "linear-gradient(135deg,#180b26,#e879f9)"
+    },
+    vinyl: {
+      label: "Vinyl Room", background: "#17110d", accent: "#d6a56d", soft: "#f1d6b5",
+      backgroundImage: "radial-gradient(ellipse at 75% 5%, #854d2766, transparent 42%), radial-gradient(ellipse at 15% 90%, #42271977, transparent 48%), linear-gradient(145deg,#100d0b,#21170f)",
+      swatch: "linear-gradient(135deg,#21170f,#d6a56d)"
+    },
+    forest: {
+      label: "Forest Signal", background: "#0b1711", accent: "#4ade80", soft: "#bbf7d0",
+      backgroundImage: "radial-gradient(ellipse at 80% 0%, #16653466, transparent 44%), radial-gradient(ellipse at 0% 85%, #14532d66, transparent 42%), linear-gradient(145deg,#07110c,#0b2117)",
+      swatch: "linear-gradient(135deg,#07110c,#4ade80)"
+    },
+    purple: {
+      label: "Purple Frequency", background: "#160d26", accent: "#c084fc", soft: "#e9d5ff",
+      backgroundImage: "radial-gradient(ellipse at 80% 5%, #7e22ce66, transparent 45%), radial-gradient(ellipse at 5% 90%, #4c1d9566, transparent 44%), linear-gradient(145deg,#0d0918,#211033)",
+      swatch: "linear-gradient(135deg,#160d26,#c084fc)"
+    },
+    sunset: {
+      label: "Sunset Radio", background: "#21101a", accent: "#fb923c", soft: "#fed7aa",
+      backgroundImage: "radial-gradient(ellipse at 80% 0%, #ea580c66, transparent 44%), radial-gradient(ellipse at 5% 90%, #be123c66, transparent 45%), linear-gradient(145deg,#160c18,#321323)",
+      swatch: "linear-gradient(135deg,#321323,#fb923c)"
+    },
+    graphite: {
+      label: "Pure Graphite", background: "#16191e", accent: "#d1d5db", soft: "#f3f4f6",
+      backgroundImage: "radial-gradient(ellipse at 80% 0%, #64748b33, transparent 45%), linear-gradient(145deg,#101318,#202630 60%,#11151a)",
+      swatch: "linear-gradient(135deg,#101318,#d1d5db)"
+    },
+    warm: {
+      label: "Warm Light", background: "#211914", accent: "#fbbf24", soft: "#fde68a",
+      backgroundImage: "radial-gradient(ellipse at 85% 0%, #b4530966, transparent 45%), radial-gradient(ellipse at 0% 90%, #78350f66, transparent 45%), linear-gradient(145deg,#17120f,#302016)",
+      swatch: "linear-gradient(135deg,#302016,#fbbf24)"
+    },
+    ocean: {
+      label: "Electric Ocean", background: "#071521", accent: "#22d3ee", soft: "#a5f3fc",
+      backgroundImage: "radial-gradient(ellipse at 80% 5%, #0891b266, transparent 45%), linear-gradient(145deg,#06111d,#092536 65%,#071521)",
+      swatch: "linear-gradient(135deg,#06111d,#22d3ee)"
+    },
+    ruby: {
+      label: "Ruby Pulse", background: "#260d15", accent: "#fb7185", soft: "#fecdd3",
+      backgroundImage: "radial-gradient(ellipse at 85% 5%, #be123c66, transparent 45%), radial-gradient(ellipse at 5% 90%, #7f1d1d66, transparent 45%), linear-gradient(145deg,#170910,#2b101c)",
+      swatch: "linear-gradient(135deg,#260d15,#fb7185)"
+    },
+    silver: {
+      label: "Silver Platinum", background: "#16191e", accent: "#d1d5db", soft: "#f3f4f6",
+      backgroundImage: "radial-gradient(ellipse at 80% 0%, #94a3b833, transparent 45%), linear-gradient(145deg,#11151b,#252a32)",
+      swatch: "linear-gradient(135deg,#16191e,#d1d5db)"
+    }
+  };
+  const themeColors = themePresets[theme] ?? themePresets.amber;
 
-  return <main style={{ backgroundColor: themeColors.background, "--theme-accent": themeColors.accent, "--theme-soft": themeColors.soft } as React.CSSProperties} className="min-h-screen pb-28 sm:pb-24 text-white">
+  const visualPresets: Record<string, { label: string; background: string }> = {
+    cyber: {
+      label: "Cyber Club",
+      background: "radial-gradient(ellipse at 50% 20%, #7e22ce88, transparent 48%), linear-gradient(135deg,#090016,#16052e 55%,#02040c)"
+    },
+    vinyl: {
+      label: "Vinyl Lounge",
+      background: "radial-gradient(circle at 50% 50%, #854d27aa, transparent 45%), linear-gradient(135deg,#100b08,#302014,#080706)"
+    },
+    studio: {
+      label: "Studio Modern",
+      background: "radial-gradient(ellipse at 80% 10%,#64748b66,transparent 45%), linear-gradient(145deg,#101827,#263447,#090e17)"
+    },
+    cosmic: {
+      label: "Cosmic Radio",
+      background: "radial-gradient(ellipse at 20% 30%,#7c3aed88,transparent 35%), radial-gradient(ellipse at 80% 70%,#2563eb77,transparent 40%), linear-gradient(135deg,#030014,#10072b)"
+    },
+    tropical: {
+      label: "Tropical FM",
+      background: "radial-gradient(ellipse at 80% 15%,#facc1577,transparent 35%), radial-gradient(ellipse at 15% 80%,#16a34a88,transparent 40%), linear-gradient(145deg,#052e27,#075e55,#071a22)"
+    },
+    underground: {
+      label: "Underground",
+      background: "radial-gradient(ellipse at 50% 0%,#dc262666,transparent 40%), linear-gradient(145deg,#090909,#241014,#050505)"
+    },
+    jazz: {
+      label: "Jazz Club",
+      background: "radial-gradient(ellipse at 50% 10%,#b4530977,transparent 45%), linear-gradient(145deg,#120d0a,#302016,#080706)"
+    },
+    nature: {
+      label: "Nature Sound",
+      background: "radial-gradient(ellipse at 80% 15%,#4ade8066,transparent 45%), linear-gradient(145deg,#06150d,#123323,#050d09)"
+    },
+    minimal: {
+      label: "Minimal White",
+      background: "radial-gradient(ellipse at 50% 0%,#ffffffaa,transparent 55%), linear-gradient(145deg,#f8fafc,#e2e8f0,#cbd5e1)"
+    },
+    retro: {
+      label: "Retro 80s",
+      background: "radial-gradient(ellipse at 20% 20%,#ec489977,transparent 40%), radial-gradient(ellipse at 80% 80%,#06b6d477,transparent 40%), linear-gradient(135deg,#170b35,#301047,#09051c)"
+    }
+  };
+
+
+  const visualArtwork = (() => {
+    switch (visualStyle) {
+      case "cyber":
+        return <div className="absolute inset-0 overflow-hidden bg-[#090016]" aria-hidden="true">
+          <div className="absolute inset-0 opacity-40" style={{backgroundImage:"linear-gradient(#a855f733 1px,transparent 1px),linear-gradient(90deg,#a855f733 1px,transparent 1px)",backgroundSize:"38px 38px",transform:"perspective(300px) rotateX(28deg) scale(1.5)"}}/>
+          <div className="absolute left-1/2 top-1/2 h-48 w-48 -translate-x-1/2 -translate-y-1/2 rounded-full border-[3px] border-fuchsia-400/70 shadow-[0_0_45px_#d946ef88,inset_0_0_35px_#a855f755] sm:h-64 sm:w-64"/>
+          <div className="absolute left-1/2 top-1/2 h-32 w-32 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-cyan-300/70 sm:h-44 sm:w-44"/>
+          <div className="absolute inset-x-0 bottom-16 flex h-20 items-end justify-center gap-2 opacity-90">{[25,55,80,42,95,60,35,75,48,90,30,65,85,40,70,50,95,35,60,80].map((h,i)=><span key={i} className="w-2 rounded-t bg-fuchsia-400 shadow-[0_0_12px_#e879f9]" style={{height:`${h}%`}}/>)}</div>
+        </div>;
+      case "vinyl":
+        return <div className="absolute inset-0 overflow-hidden bg-[#100b08]" aria-hidden="true">
+          <div className="absolute -right-10 -top-20 h-80 w-80 rounded-full border-[22px] border-[#754522] bg-[repeating-radial-gradient(circle,#17110d_0px,#17110d_5px,#3b281b_6px,#17110d_8px)] shadow-2xl sm:h-96 sm:w-96"/>
+          <div className="absolute right-24 top-20 h-24 w-24 rounded-full border-[12px] border-[#b77936] bg-[#d6a34a] shadow-[0_0_25px_#b7793688]"/>
+          <div className="absolute bottom-8 left-10 h-2 w-48 rotate-[-18deg] rounded-full bg-[#c4a47b] shadow-[0_0_12px_#d6a34a]"/>
+          <div className="absolute bottom-10 left-16 h-28 w-28 rounded-full border border-[#b77936]/50"/>
+          <div className="absolute bottom-0 inset-x-0 h-20 bg-gradient-to-t from-[#a16207]/20 to-transparent"/>
+        </div>;
+      case "studio":
+        return <div className="absolute inset-0 overflow-hidden bg-[#101827]" aria-hidden="true">
+          <div className="absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-slate-500/30 to-transparent"/>
+          <div className="absolute left-[12%] top-8 h-32 w-1 rounded-full bg-slate-300/50"/>
+          <div className="absolute left-[9%] top-7 h-8 w-8 rounded-full border-2 border-slate-300 bg-slate-700 shadow-lg"/>
+          <div className="absolute left-[9%] top-16 h-24 w-8 rounded-full border border-slate-400/60 bg-slate-700/70"/>
+          <div className="absolute bottom-8 left-[8%] right-[8%] h-28 rounded-xl border border-slate-400/40 bg-gradient-to-b from-slate-600 to-slate-950 shadow-2xl"/>
+          <div className="absolute bottom-20 left-[12%] right-[12%] flex justify-around">{Array.from({length:12},(_,i)=><div key={i} className="flex flex-col items-center gap-2"><div className="h-10 w-3 rounded-full bg-slate-800 ring-1 ring-slate-400/50"/><div className="h-2 w-5 rounded bg-cyan-300/70"/></div>)}</div>
+          <div className="absolute bottom-12 left-[15%] right-[15%] flex gap-2">{Array.from({length:8},(_,i)=><div key={i} className="h-1 flex-1 rounded bg-cyan-300/60"/>)}</div>
+        </div>;
+      case "cosmic":
+        return <div className="absolute inset-0 overflow-hidden bg-[#030014]" aria-hidden="true">
+          <div className="absolute inset-0" style={{background:"radial-gradient(ellipse at 30% 45%,#7c3aed88,transparent 35%),radial-gradient(ellipse at 75% 55%,#2563eb88,transparent 35%)"}}/>
+          {Array.from({length:65},(_,i)=><i key={i} className="absolute h-1 w-1 rounded-full bg-white" style={{left:`${(i*37)%100}%`,top:`${(i*53)%95}%`,opacity:.35+(i%6)/10}}/>)}
+          <div className="absolute right-[18%] top-[15%] h-36 w-36 rounded-full bg-gradient-to-br from-violet-300 via-purple-600 to-indigo-950 shadow-[0_0_60px_#8b5cf688] sm:h-48 sm:w-48"/>
+          <div className="absolute right-[8%] top-[40%] h-12 w-64 rotate-[-25deg] rounded-full border-[10px] border-cyan-300/50 shadow-[0_0_30px_#38bdf8]"/>
+          <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-indigo-950 to-transparent"/>
+        </div>;
+      case "tropical":
+        return <div className="absolute inset-0 overflow-hidden bg-gradient-to-b from-[#f59e0b] via-[#0e7490] to-[#052e27]" aria-hidden="true">
+          <div className="absolute right-[20%] top-10 h-28 w-28 rounded-full bg-yellow-200 shadow-[0_0_65px_#fde68a]"/>
+          <div className="absolute bottom-0 inset-x-0 h-1/2 bg-gradient-to-t from-[#052e27] via-[#0f766e]/70 to-transparent"/>
+          <svg viewBox="0 0 1000 300" preserveAspectRatio="none" className="absolute inset-0 h-full w-full">
+            <path d="M0 220 Q180 160 350 220 T700 210 T1000 190 V300 H0Z" fill="#064e3b" opacity=".8"/>
+            <path d="M0 255 Q200 205 400 255 T800 240 T1000 250 V300 H0Z" fill="#0f766e"/>
+            <path d="M120 300 Q160 180 100 85 M120 170 Q50 75 20 100 M120 170 Q150 60 230 75 M120 200 Q45 150 0 175 M120 200 Q190 130 260 145" fill="none" stroke="#052e27" strokeWidth="13" strokeLinecap="round"/>
+            <path d="M860 300 Q820 180 890 75 M870 170 Q790 75 740 90 M870 160 Q920 60 990 85 M870 200 Q800 145 750 155 M870 200 Q940 130 1000 150" fill="none" stroke="#052e27" strokeWidth="12" strokeLinecap="round"/>
+          </svg>
+        </div>;
+      case "underground":
+        return <div className="absolute inset-0 overflow-hidden bg-[#090909]" aria-hidden="true">
+          <div className="absolute inset-0 opacity-50" style={{backgroundImage:"repeating-linear-gradient(90deg,transparent 0 65px,#ffffff0a 66px 68px),repeating-linear-gradient(0deg,transparent 0 65px,#ffffff0a 66px 68px)"}}/>
+          <div className="absolute left-1/2 top-0 h-full w-1/3 -translate-x-1/2 bg-gradient-to-b from-red-700/40 via-red-950/10 to-transparent blur-2xl"/>
+          <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-red-950/70 to-transparent"/>
+          <div className="absolute bottom-12 left-[12%] right-[12%] flex h-28 items-end justify-around border-b-2 border-red-500/60">{Array.from({length:16},(_,i)=><div key={i} className="w-3 bg-red-600/70 shadow-[0_0_14px_#dc2626]" style={{height:`${25+(i*29)%75}%`}}/>)}</div>
+          <div className="absolute left-1/2 top-10 h-2 w-2 -translate-x-1/2 rounded-full bg-red-400 shadow-[0_0_60px_25px_#dc262655]"/>
+        </div>;
+      case "jazz":
+        return <div className="absolute inset-0 overflow-hidden bg-[#160d08]" aria-hidden="true">
+          <div className="absolute left-1/2 top-[-50%] h-[150%] w-[65%] -translate-x-1/2 bg-gradient-to-b from-amber-200/30 via-amber-500/10 to-transparent" style={{clipPath:"polygon(35% 0,65% 0,100% 100%,0 100%)"}}/>
+          <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-black to-transparent"/>
+          <svg viewBox="0 0 1000 300" className="absolute inset-0 h-full w-full" aria-hidden="true">
+            <path d="M520 65 C600 50 640 100 610 150 C585 190 535 160 550 130 C565 100 600 125 580 145 M550 130 L490 230 M580 145 L640 230 M490 230 L470 250 M640 230 L660 250" fill="none" stroke="#d6a34a" strokeWidth="13" strokeLinecap="round"/>
+            <circle cx="550" cy="70" r="13" fill="#d6a34a"/>
+            <path d="M250 250 Q320 190 390 250 M210 260 H430" fill="none" stroke="#8b5e34" strokeWidth="8"/>
+          </svg>
+          <div className="absolute bottom-8 left-8 flex gap-2">{[1,2,3,4,5].map(i=><div key={i} className="h-2 w-2 rounded-full bg-amber-300/70"/>)}</div>
+        </div>;
+      case "nature":
+        return <div className="absolute inset-0 overflow-hidden bg-gradient-to-b from-[#7dd3a7] via-[#285b42] to-[#071b12]" aria-hidden="true">
+          <div className="absolute right-[18%] top-8 h-20 w-20 rounded-full bg-amber-100/80 blur-[1px] shadow-[0_0_55px_#bbf7d0]"/>
+          <svg viewBox="0 0 1000 300" preserveAspectRatio="none" className="absolute inset-0 h-full w-full">
+            <path d="M0 230 L180 70 L350 230 L540 95 L760 245 L900 100 L1000 200 V300 H0Z" fill="#22543d"/>
+            <path d="M0 260 Q200 150 400 255 T800 230 T1000 250 V300 H0Z" fill="#14532d"/>
+            <path d="M0 285 Q220 220 450 280 T1000 270 V300 H0Z" fill="#052e16"/>
+            <path d="M180 70 L150 105 L195 95 L220 110Z M540 95 L510 130 L550 120 L575 135Z" fill="#d1fae5" opacity=".8"/>
+          </svg>
+          <div className="absolute bottom-10 left-[12%] h-24 w-1 rounded-full bg-emerald-200/50"/>
+          <div className="absolute bottom-28 left-[9%] h-10 w-10 rounded-full bg-emerald-300/40 blur-xl"/>
+        </div>;
+      case "minimal":
+        return <div className="absolute inset-0 overflow-hidden bg-[#f4f5f2]" aria-hidden="true">
+          <div className="absolute inset-0 bg-gradient-to-br from-white via-[#eef1f0] to-[#dce3e2]"/>
+          <div className="absolute right-[12%] top-[12%] h-48 w-48 rounded-full border border-slate-300/70 sm:h-64 sm:w-64"/>
+          <div className="absolute right-[17%] top-[20%] h-36 w-36 rounded-full border border-slate-400/50 sm:h-48 sm:w-48"/>
+          <div className="absolute bottom-0 left-0 right-0 h-1/3 bg-gradient-to-t from-slate-200/80 to-transparent"/>
+          <div className="absolute left-[8%] top-[22%] h-1 w-24 bg-slate-400"/>
+          <div className="absolute left-[8%] top-[30%] h-1 w-14 bg-slate-300"/>
+        </div>;
+      case "retro":
+        return <div className="absolute inset-0 overflow-hidden bg-[#170b35]" aria-hidden="true">
+          <div className="absolute inset-0 opacity-60" style={{backgroundImage:"linear-gradient(#ec489755 1px,transparent 1px),linear-gradient(90deg,#06b6d455 1px,transparent 1px)",backgroundSize:"34px 34px",transform:"perspective(220px) rotateX(48deg) scale(1.6)",transformOrigin:"bottom"}}/>
+          <div className="absolute left-1/2 top-[18%] h-36 w-36 -translate-x-1/2 rounded-full bg-gradient-to-b from-yellow-200 via-pink-500 to-purple-700 shadow-[0_0_55px_#ec4899aa]" style={{clipPath:"polygon(0 0,100% 0,100% 100%,0 100%)"}}/>
+          <div className="absolute left-1/2 top-[18%] h-36 w-36 -translate-x-1/2 rounded-full" style={{background:"repeating-linear-gradient(to bottom,transparent 0 10px,#170b35 11px 15px)"}}/>
+          <div className="absolute bottom-10 left-1/2 h-1 w-3/4 -translate-x-1/2 bg-cyan-400 shadow-[0_0_25px_#22d3ee]"/>
+          <div className="absolute bottom-16 left-[12%] h-20 w-20 rotate-45 border-2 border-pink-400/70"/>
+        </div>;
+      default:
+        return <div className="absolute inset-0 bg-gradient-to-br from-violet-950 to-slate-950" aria-hidden="true"/>;
+    }
+  })();
+
+  return <main style={{ backgroundColor: themeColors.background, backgroundImage: themeColors.backgroundImage, "--theme-accent": themeColors.accent, "--theme-soft": themeColors.soft } as React.CSSProperties} className="min-h-screen pb-28 sm:pb-24 text-white">
     <audio id="hq-audio"
       onPlaying={(e) => {
         const audio = e.currentTarget;
@@ -647,19 +892,27 @@ export default function Home() {
       <div className="mx-auto flex max-w-7xl items-center gap-3">
         <img src="/icons/icon-192.png" alt="HQ Radio Broadcast logo" className="h-10 w-10 shrink-0 rounded-xl border-2 border-[var(--theme-accent)] object-cover shadow-[0_0_12px_var(--theme-accent)]" />
         <div><strong className="tracking-[0.16em]">RADIO BROADCAST</strong><p className="text-xs text-slate-400">THE WORLD, IN HIGH QUALITY</p></div>
-        <div className="relative ml-auto"><button type="button" onClick={() => setSettingsOpen(open => !open)} aria-label="Settings" aria-expanded={settingsOpen} className="grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/5 text-xl text-slate-200 transition hover:border-[var(--theme-accent)]" title="Settings">⚙</button>{settingsOpen && <div className="absolute right-0 top-12 z-50 w-60 rounded-xl border border-white/15 bg-[#151a22] p-4 shadow-2xl"><h2 className="mb-3 text-sm font-semibold text-white">Settings</h2><label htmlFor="hq-theme" className="mb-2 block text-xs text-slate-400">Appearance · Theme</label><select id="hq-theme" value={theme} onChange={e => setTheme(e.target.value)} className="w-full rounded-lg border border-white/15 bg-[#0a0d12] px-3 py-2 text-sm text-white"><option value="amber">Amber · Solar Gold</option><option value="ocean">Ocean · Electric Blue</option><option value="forest">Forest · Emerald</option><option value="purple">Purple · Cosmic Violet</option><option value="ruby">Ruby · Crimson Pulse</option><option value="silver">Silver · Platinum Night</option></select><label htmlFor="hq-visual-style" className="mb-2 mt-4 block text-xs text-slate-400">Visual Style</label><select id="hq-visual-style" value={visualStyle} onChange={e => setVisualStyle(e.target.value)} className="w-full rounded-lg border border-white/15 bg-[#0a0d12] px-3 py-2 text-sm text-white"><option value="globe">Globe Signature</option><option value="wave">Wave Experience</option><option value="network">Global Network</option></select><div className="mt-4 border-t border-white/10 pt-3"><button type="button" onClick={() => void checkCatalogUpdates()} disabled={catalogUpdating} className="w-full rounded-lg border border-[var(--theme-accent)]/50 bg-white/5 px-3 py-2 text-sm text-white transition hover:bg-white/10 disabled:opacity-50">{catalogUpdating ? "Checking..." : "Check catalog updates"}</button>{catalogUpdateMessage && <p className="mt-2 text-xs text-slate-400">{catalogUpdateMessage}</p>}</div></div>}</div>
+        <div className="relative ml-auto"><button type="button" onClick={() => setSettingsOpen(open => !open)} aria-label="Settings" aria-expanded={settingsOpen} className="grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/5 text-xl text-slate-200 transition hover:border-[var(--theme-accent)]" title="Settings">⚙</button>{settingsOpen && <div className="absolute right-0 top-12 z-50 w-60 rounded-xl border border-white/15 bg-[#151a22] p-4 shadow-2xl"><h2 className="mb-3 text-sm font-semibold text-white">Settings</h2><label className="mb-3 block text-xs text-slate-400">Appearance · Choose your atmosphere</label><div className="grid grid-cols-2 gap-2">{Object.entries(themePresets).map(([key, preset]) => <button key={key} type="button" onClick={() => setTheme(key)} aria-pressed={theme === key} className={`flex min-h-16 items-center gap-2 rounded-xl border p-2 text-left transition hover:-translate-y-0.5 ${theme === key ? "border-[var(--theme-accent)] bg-white/10 ring-1 ring-[var(--theme-accent)]/40" : "border-white/10 bg-black/20 hover:border-white/30"}`}><span className="h-9 w-9 shrink-0 rounded-lg border border-white/15 shadow-inner" style={{ background: preset.swatch }} /><span className="min-w-0"><span className="block text-xs font-semibold leading-tight text-white">{preset.label}</span>{theme === key && <span className="mt-1 block text-[10px] text-[var(--theme-soft)]">Selected ✓</span>}</span></button>)}</div><label htmlFor="hq-visual-style" className="mb-2 mt-4 block text-xs text-slate-400">Visual Environment</label>
+        <select id="hq-visual-style" value={visualStyle} onChange={e => setVisualStyle(e.target.value)} className="w-full rounded-lg border border-white/15 bg-[#0a0d12] px-3 py-2 text-sm text-white">
+          {Object.entries(visualPresets).map(([key, preset]) => (
+            <option key={key} value={key}>{preset.label}</option>
+          ))}
+        </select><div className="mt-4 border-t border-white/10 pt-3"><button type="button" onClick={() => void checkCatalogUpdates()} disabled={catalogUpdating} className="w-full rounded-lg border border-[var(--theme-accent)]/50 bg-white/5 px-3 py-2 text-sm text-white transition hover:bg-white/10 disabled:opacity-50">{catalogUpdating ? "Checking..." : "Check catalog updates"}</button>{catalogUpdateMessage && <p className="mt-2 text-xs text-slate-400">{catalogUpdateMessage}</p>}</div></div>}</div>
       </div>
     </header>
     <section className="mx-auto max-w-7xl px-6 pt-6">
-      <div className="flex items-center gap-4 rounded-2xl border border-amber-300/25 bg-gradient-to-r from-amber-300/[0.10] to-white/[0.02] p-5 sm:p-6">
-        <div className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-black/30 p-2">
+      <div className="flex flex-wrap items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.035] p-4 shadow-sm sm:p-5">
+        <div className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-white/[0.04] p-2 sm:h-16 sm:w-16">
           {currentStation && logoForStation(currentStation.id) ? <img src={logoForStation(currentStation.id)} alt={`Logo ${currentStation.name}`} className="h-full w-full object-contain" onError={e => { const img = e.currentTarget; const local = stationLogos[currentStation.id]?.localLogoUrl; if (local && !img.dataset.localFallback) { img.dataset.localFallback = "1"; img.src = local; return; } if (currentStation.source === "manual" && currentStation.homepage && !img.dataset.googleFallback) { img.dataset.googleFallback = "1"; img.src = `https://www.google.com/s2/favicons?domain_url=${encodeURIComponent(currentStation.homepage)}&sz=128`; return; } img.style.display = "none"; const fallback = img.parentElement?.querySelector("[data-now-playing-fallback]") as HTMLElement | null; if (fallback) fallback.style.display = "flex"; }} /> : null}<span data-now-playing-fallback className={`h-full w-full items-center justify-center ${currentStation && logoForStation(currentStation.id) ? "hidden" : "flex"}`}>{currentStation ? countryFlag(currentStation.country, stationLogos[currentStation.id]?.countryCode || "") || <span className="text-xl font-black text-[var(--theme-soft)]">HQ</span> : <img src="/icons/hq-radio-broadcast-logo.png" alt="HQ Radio Broadcast" className="h-full w-full object-contain" />}</span>
         </div>
         <div className="min-w-0 flex-1">
           <p className="mb-1 text-xs font-semibold uppercase tracking-[0.2em] text-[var(--theme-soft)]">Now Playing</p>
           {currentStation ? <><h2 className="truncate text-xl font-semibold sm:text-2xl">{currentStation.name}</h2>{trackTitle && <p className="mt-1 truncate text-base font-medium text-white">{trackTitle.includes(" - ") ? <><span className="text-[var(--theme-soft)]">{trackTitle.split(" - ")[0]}</span><span> — {trackTitle.split(" - ").slice(1).join(" - ")}</span></> : trackTitle}</p>}<p className="mt-1 text-sm text-slate-400">{currentStation.country || "Country unavailable"} · {currentStation.codec || "Codec n/a"} · {currentStation.bitrate > 0 ? currentStation.bitrate : "Bitrate sconosciuto"}{currentStation.bitrate ? " kbps" : ""}</p>{connecting === currentStation.id && <div role="status" aria-live="polite" className="mt-3 flex items-center gap-3"><div className="flex h-6 items-center gap-1" aria-hidden="true">{[0,1,2,3,4].map(n => <span key={n} className="hq-stream-bar" />)}</div><div><p className="text-sm font-medium text-[var(--theme-accent)]">Connecting to radio...</p><p className="text-xs text-slate-400">Preparing your HQ audio stream. Just a moment.</p></div></div>}{connecting === currentStation.id ? <p className="mt-2 text-xs font-semibold tracking-wider text-[var(--theme-accent)]">● CONNECTING</p> : playing === currentStation.id ? <p className="mt-2 text-xs font-semibold tracking-wider text-[var(--theme-soft)]">● LIVE RADIO</p> : null}</> : <><h2 className="text-lg font-medium text-slate-300">No station playing</h2><p className="mt-1 text-sm text-slate-500">Choose a station and press Listen to start streaming.</p></>}
         </div>
-        {currentStation && <button onClick={() => {
+        {currentStation && <div className="flex shrink-0 items-center gap-2">
+          <button type="button" aria-label="Play or resume" title="Play / Resume" onClick={() => { if (playing !== currentStation.id) listen(currentStation); }} disabled={playing === currentStation.id || connecting === currentStation.id} className="rounded-xl bg-[var(--theme-accent)] px-3 py-2 text-sm font-semibold text-black transition hover:brightness-110 disabled:opacity-40">Play</button>
+          <button type="button" aria-label="Pause" title="Pause" onClick={() => { const audio = document.getElementById("hq-audio") as HTMLAudioElement | null; if (audio && playing === currentStation.id) { audio.pause(); setPlaying(""); setConnecting(""); } }} disabled={playing !== currentStation.id} className="rounded-xl border border-white/15 px-3 py-2 text-sm text-white transition hover:bg-white/5 disabled:opacity-40">Pause</button>
+          <button onClick={() => {
           const audio = document.getElementById("hq-audio") as HTMLAudioElement | null;
           if (playTimeoutRef.current !== null) {
             window.clearTimeout(playTimeoutRef.current);
@@ -678,28 +931,129 @@ export default function Home() {
           setConnecting("");
           setError("");
           setTrackTitle("");
-        }} className="shrink-0 rounded-lg border border-white/15 px-4 py-2 text-sm text-slate-200 transition hover:border-amber-300/50">Stop</button>}
-      </div>
-      <div className="mt-3 flex flex-wrap items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-4">
-        <div className="mr-2"><p className="text-sm font-semibold text-[var(--theme-soft)]">Sleep Timer</p><p className="text-xs text-slate-400">Stop playback automatically</p></div>
-        {!sleepTimerActive ? <>
-          <select aria-label="Sleep timer duration" value={sleepMinutes} onChange={e => setSleepMinutes(Number(e.target.value))} className="rounded-lg border border-white/15 bg-[#111720] px-3 py-2 text-sm text-white">
-            <option value={15}>15 minutes</option><option value={30}>30 minutes</option><option value={45}>45 minutes</option><option value={60}>60 minutes</option>
-          </select>
-          <button type="button" onClick={() => { setSleepRemaining(sleepMinutes * 60); setSleepTimerActive(true); }} className="rounded-lg border border-amber-300/40 bg-amber-300/10 px-4 py-2 text-sm font-semibold text-amber-100 transition hover:bg-amber-300/20">Start timer</button>
-        </> : <>
-          <span className="rounded-lg bg-white/5 px-3 py-2 font-mono text-sm tabular-nums text-white">{String(Math.floor(sleepRemaining / 60)).padStart(2, "0")}:{String(sleepRemaining % 60).padStart(2, "0")} remaining</span>
-          <button type="button" onClick={() => { setSleepTimerActive(false); setSleepRemaining(0); }} className="rounded-lg border border-white/15 px-4 py-2 text-sm text-slate-200 transition hover:border-amber-300/50">Cancel timer</button>
-        </>}
+        }} className="rounded-xl border border-white/15 px-3 py-2 text-sm text-slate-200 transition hover:bg-white/5">Stop</button></div>}
+        <div className="mt-1 flex w-full basis-full flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-3">
+          <div className="flex items-center gap-2">
+            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-white/[0.04]">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" className="h-5 w-5 text-[var(--theme-soft)]" aria-hidden="true">
+                <circle cx="12" cy="13" r="8"/>
+                <path d="M12 9v4l2.5 1.5M9 2h6M12 2v3"/>
+              </svg>
+            </span>
+            <div>
+              <p className="text-sm font-semibold text-white">Sleep Timer</p>
+              <p className="text-xs text-slate-400">Stop playback automatically</p>
+            </div>
+          </div>
+          {!sleepTimerActive ? <>
+            <div className="flex flex-wrap items-center gap-2">
+              <select aria-label="Sleep timer duration" value={sleepMinutes} onChange={e => setSleepMinutes(Number(e.target.value))} className="rounded-lg border border-white/15 bg-[#111720] px-3 py-2 text-sm text-white">
+                <option value={15}>15 minutes</option>
+                <option value={30}>30 minutes</option>
+                <option value={45}>45 minutes</option>
+                <option value={60}>60 minutes</option>
+              </select>
+              <button type="button" onClick={() => { setSleepRemaining(sleepMinutes * 60); setSleepTimerActive(true); }} className="rounded-lg border border-[var(--theme-accent)]/40 bg-[var(--theme-accent)]/10 px-4 py-2 text-sm font-semibold text-[var(--theme-soft)] transition hover:bg-[var(--theme-accent)]/20">Start timer</button>
+            </div>
+          </> : <>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="rounded-lg bg-white/[0.05] px-3 py-2 font-mono text-sm tabular-nums text-white">
+                <span className="text-[var(--theme-accent)]">● </span>
+                {String(Math.floor(sleepRemaining / 60)).padStart(2, "0")}:{String(sleepRemaining % 60).padStart(2, "0")} remaining
+              </span>
+              <button type="button" onClick={() => { setSleepTimerActive(false); setSleepRemaining(0); }} className="rounded-lg border border-white/15 px-3 py-2 text-sm text-slate-200 transition hover:bg-white/5">Cancel timer</button>
+            </div>
+          </>}
+        </div>
       </div>
     </section>
     <section className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 sm:pt-10">
-      {visualStyle === "globe" ? <img src="/images/radio-universe-banner.png" alt="HQ Radio Broadcast — The World, in High Quality" className="mb-10 block h-auto w-full rounded-2xl border border-white/10 shadow-2xl" /> : visualStyle === "wave" ? <div role="img" aria-label="Wave Experience — luminous sound waves" className="relative mb-10 flex h-56 w-full items-center justify-center overflow-hidden rounded-2xl border border-white/10 shadow-2xl sm:h-72" style={{background: "radial-gradient(ellipse at center, color-mix(in srgb, var(--theme-accent) 22%, #07111d), #05080f 75%)"}}><div className="absolute inset-0 opacity-50" style={{backgroundImage: "repeating-radial-gradient(ellipse at center, transparent 0 18px, var(--theme-accent) 19px 20px, transparent 21px 35px)"}}/><svg viewBox="0 0 1000 220" preserveAspectRatio="none" className="relative h-full w-full" aria-hidden="true"><defs><linearGradient id="hq-wave-gradient"><stop offset="0%" stopColor="var(--theme-soft)" stopOpacity=".1"/><stop offset="50%" stopColor="var(--theme-accent)"/><stop offset="100%" stopColor="var(--theme-soft)" stopOpacity=".1"/></linearGradient></defs>{Array.from({length: 7},(_,i)=><path key={i} d={`M 0 ${110+i*3} C 100 ${20+i*5}, 150 ${200-i*4}, 250 110 S 400 ${20+i*5}, 500 110 S 650 ${200-i*4}, 750 110 S 900 ${20+i*5}, 1000 110`} fill="none" stroke="url(#hq-wave-gradient)" strokeWidth={i===3?4:1.5} opacity={1-i*.1}/>)}</svg><div className="absolute bottom-5 left-6 text-xs font-semibold uppercase tracking-[.35em] text-[var(--theme-soft)] sm:text-sm">Wave Experience · Feel the frequency</div></div> : <div role="img" aria-label="Global Network — connected cities around the world" className="relative mb-10 flex h-56 w-full items-center justify-center overflow-hidden rounded-2xl border border-white/10 shadow-2xl sm:h-72" style={{background: "radial-gradient(ellipse at center, color-mix(in srgb, var(--theme-accent) 18%, #0b1220), #03060c 78%)"}}><svg viewBox="0 0 1000 300" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 h-full w-full" aria-hidden="true"><defs><linearGradient id="hq-network-gradient"><stop offset="0%" stopColor="var(--theme-soft)" stopOpacity=".15"/><stop offset="50%" stopColor="var(--theme-accent)"/><stop offset="100%" stopColor="var(--theme-soft)" stopOpacity=".15"/></linearGradient></defs><g fill="none" stroke="url(#hq-network-gradient)" strokeWidth="1.5">{[[120,90,300,170],[300,170,480,80],[480,80,650,190],[650,190,850,90],[120,90,210,240],[210,240,480,80],[480,80,780,250],[780,250,850,90],[300,170,650,190],[210,240,650,190]].map(([x1,y1,x2,y2],i)=><line key={i} x1={x1} y1={y1} x2={x2} y2={y2}/>)}</g><g fill="var(--theme-accent)">{[[120,90],[300,170],[480,80],[650,190],[850,90],[210,240],[780,250]].map(([cx,cy],i)=><circle key={i} cx={cx} cy={cy} r="5"><animate attributeName="r" values="4;7;4" dur="3s" begin={`${i*.3}s`} repeatCount="indefinite"/></circle>)}</g></svg><div className="absolute bottom-5 left-6 text-xs font-semibold uppercase tracking-[.35em] text-[var(--theme-soft)] sm:text-sm">Global Network · One world, many voices</div></div>}
+      <div role="img" aria-label={visualPresets[visualStyle]?.label || "Radio visual environment"} className="relative mb-10 flex h-56 w-full items-center justify-center overflow-hidden rounded-2xl border border-white/10 shadow-2xl sm:h-72" style={{ backgroundImage: visualPresets[visualStyle]?.background || visualPresets.cyber.background, backgroundPosition: "center", backgroundSize: "cover" }}>
+        {visualArtwork}
+        <div className={`absolute inset-0 ${visualStyle === "minimal" ? "bg-white/10" : "bg-black/10"}`} />
+        <div className={`absolute bottom-5 left-6 text-xs font-semibold uppercase tracking-[.3em] drop-shadow-lg sm:text-sm ${visualStyle === "minimal" ? "text-slate-800" : "text-white"}`}>
+          {`${visualPresets[visualStyle]?.label || "HQ Radio"} · The World, in High Quality`}
+        </div>
+      </div>
       <p className="mb-5 text-xs uppercase tracking-widest text-[var(--theme-soft)]">Live radio catalog</p>
       <h1 className="text-5xl font-semibold sm:text-7xl">The world sounds <span className="text-[var(--theme-accent)]">better</span> here.</h1>
       <p className="mt-6 max-w-2xl leading-7 text-slate-400">Discover radio stations around the world with declared bitrate of at least 192 kbps.</p>
       <input value={query} onChange={e => { setQuery(e.target.value); setShowResults(true); }} onKeyDown={e => { if (e.key === "Enter") setShowResults(true); }} placeholder="Search stations, countries or genres..." className="mt-8 w-full rounded-xl border border-white/10 bg-white/5 px-5 py-4 outline-none focus:border-amber-300 sm:max-w-2xl" />
-      <div className="mt-3 flex flex-wrap items-center gap-3"><button onClick={() => { setQuery(""); setShowResults(true); }} className="rounded-lg border border-white/15 px-4 py-3 text-base text-slate-200 transition hover:border-amber-300/50">Explore all stations</button><button onClick={() => setFiltersOpen(v => !v)} aria-expanded={filtersOpen} className="group inline-flex items-center gap-3 rounded-xl border border-amber-300/40 bg-amber-300/10 px-5 py-3 text-base font-semibold text-amber-100 shadow-lg shadow-amber-950/20 transition hover:border-amber-300 hover:bg-amber-300/15"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className="h-6 w-6 transition-transform group-hover:rotate-12"><path strokeLinecap="round" strokeLinejoin="round" d="M4 7h9m4 0h3M4 17h3m4 0h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg><span>Filters</span><span className="text-xs opacity-70">{filtersOpen ? "−" : "+"}</span></button></div>
+      <div className="mt-8 grid gap-4 sm:grid-cols-2">
+        <button type="button"
+          onClick={() => setExploreMode(exploreMode === "geography" ? "" : "geography")}
+          aria-expanded={exploreMode === "geography"}
+          className="group relative min-h-44 overflow-hidden rounded-2xl border border-white/15 bg-gradient-to-br from-cyan-500/20 via-blue-900/30 to-slate-950 p-6 text-left transition hover:-translate-y-1 hover:border-[var(--theme-accent)] hover:shadow-xl">
+          <span className="absolute -right-5 -top-8 text-8xl opacity-20" aria-hidden="true">🌍</span>
+          <span className="relative block text-xs font-semibold tracking-[.25em] text-cyan-200">EXPLORE THE WORLD</span>
+          <span className="relative mt-3 block text-3xl font-semibold text-white">Geography</span>
+          <span className="relative mt-2 block text-sm text-slate-300">Explore radio by continent and country.</span>
+          <span className="relative mt-5 inline-block rounded-lg border border-cyan-200/30 bg-black/20 px-4 py-2 text-sm font-semibold text-cyan-100">{exploreMode === "geography" ? "Close exploration −" : "Explore countries →"}</span>
+        </button>
+        <button type="button"
+          onClick={() => setExploreMode(exploreMode === "genre" ? "" : "genre")}
+          aria-expanded={exploreMode === "genre"}
+          className="group relative min-h-44 overflow-hidden rounded-2xl border border-white/15 bg-gradient-to-br from-fuchsia-500/20 via-purple-900/30 to-slate-950 p-6 text-left transition hover:-translate-y-1 hover:border-[var(--theme-accent)] hover:shadow-xl">
+          <span className="absolute -right-3 -top-5 text-8xl opacity-20" aria-hidden="true">♫</span>
+          <span className="relative block text-xs font-semibold tracking-[.25em] text-fuchsia-200">FIND YOUR SOUND</span>
+          <span className="relative mt-3 block text-3xl font-semibold text-white">Genre</span>
+          <span className="relative mt-2 block text-sm text-slate-300">Discover stations by musical style.</span>
+          <span className="relative mt-5 inline-block rounded-lg border border-fuchsia-200/30 bg-black/20 px-4 py-2 text-sm font-semibold text-fuchsia-100">{exploreMode === "genre" ? "Close exploration −" : "Explore genres →"}</span>
+        </button>
+      </div>
+
+      {exploreMode === "geography" && <div className="mt-5 rounded-2xl border border-white/10 bg-white/[0.035] p-5 sm:p-6">
+        <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <p className="text-xs font-semibold tracking-[.2em] text-[var(--theme-soft)]">GEOGRAPHY</p>
+            <h2 className="mt-1 text-2xl font-semibold">Choose a continent</h2>
+          </div>
+          <span className="text-sm text-slate-400">{countries.length} countries in the catalog</span>
+        </div>
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+          {Object.keys(continentCountries).map(continent => (
+            <button key={continent} type="button"
+              onClick={() => setSelectedContinent(continent)}
+              className={`rounded-xl border px-3 py-4 text-left text-sm font-semibold transition ${selectedContinent === continent ? "border-[var(--theme-accent)] bg-[var(--theme-accent)]/10 text-[var(--theme-soft)]" : "border-white/10 bg-black/10 text-slate-200 hover:border-white/30"}`}>
+              {continent}
+            </button>
+          ))}
+        </div>
+        <h3 className="mb-3 mt-6 text-sm font-semibold text-slate-300">{selectedContinent} · Select a country</h3>
+        <div className="flex flex-wrap gap-2">
+          {countries.filter(countryName => continentCountries[selectedContinent]?.includes(countryName)).map(countryName => (
+            <button key={countryName} type="button"
+              onClick={() => { setCountry(countryName); setGenre("All stations"); setQuery(""); setShowResults(true); }}
+              className={`rounded-full border px-3 py-2 text-sm transition ${country === countryName ? "border-[var(--theme-accent)] bg-[var(--theme-accent)]/15 text-[var(--theme-soft)]" : "border-white/10 bg-white/[0.04] text-slate-200 hover:border-[var(--theme-accent)]"}`}>
+              {countryFlag(countryName)} {countryName}
+            </button>
+          ))}
+        </div>
+        <button type="button" onClick={() => { setCountry("All countries"); setShowResults(true); }}
+          className="mt-5 rounded-lg border border-white/15 px-4 py-2 text-sm text-slate-300 hover:border-[var(--theme-accent)]">
+          Show all countries
+        </button>
+      </div>}
+
+      {exploreMode === "genre" && <div className="mt-5 rounded-2xl border border-white/10 bg-white/[0.035] p-5 sm:p-6">
+        <p className="text-xs font-semibold tracking-[.2em] text-[var(--theme-soft)]">GENRE</p>
+        <h2 className="mb-5 mt-1 text-2xl font-semibold">What do you want to hear?</h2>
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+          {genres.filter(item => item !== "All stations").map((item, index) => (
+            <button key={item} type="button"
+              onClick={() => { setGenre(item); setCountry("All countries"); setQuery(""); setShowResults(true); }}
+              className={`rounded-xl border p-4 text-left transition hover:-translate-y-0.5 hover:border-[var(--theme-accent)] ${genre === item ? "border-[var(--theme-accent)] bg-[var(--theme-accent)]/10 text-[var(--theme-soft)]" : "border-white/10 bg-black/10 text-white"}`}>
+              <span className="mb-2 block text-xl" aria-hidden="true">{["🎸","🤘","⚡","🎧","🎤","🪩","🏠","🔊","🌌","🎷","🎺","🌿","🌙","🎙️","🌴","🎹","🤠","🪕","⚽"][index] || "♫"}</span>
+              <span className="text-sm font-semibold">{item}</span>
+            </button>
+          ))}
+        </div>
+        <button type="button" onClick={() => { setGenre("All stations"); setShowResults(true); }}
+          className="mt-5 rounded-lg border border-white/15 px-4 py-2 text-sm text-slate-300 hover:border-[var(--theme-accent)]">
+          Show all genres
+        </button>
+      </div>}
+
       <div className="mt-4 flex flex-wrap gap-2">
         <button onClick={() => setLibraryOpen(v => !v)} aria-expanded={libraryOpen} className="rounded-lg border border-white/15 px-3 py-2 text-sm">♡ My Library ({personalStations.length})</button>
         <button onClick={() => setInfoOpen(v => !v)} aria-expanded={infoOpen} className="rounded-lg border border-white/15 px-3 py-2 text-sm">ⓘ INFO</button>
@@ -840,7 +1194,7 @@ export default function Home() {
       <p className="mt-8 text-xs leading-6 text-slate-500">Bitrate and codec are supplied by the directory and are not independent quality certifications. Some streams may not play in every browser.</p>
     </section>
     <footer className="border-t border-white/10 px-6 py-8 text-center text-xs text-slate-500">HQ RADIO BROADCAST · A world of radio, selected for sound</footer>
-    {currentStation && <div data-hq-fixed-player className="fixed inset-x-0 bottom-0 z-[60] border-t border-white/10 bg-[#0a0d12]/95 px-3 py-3 shadow-2xl backdrop-blur-xl sm:px-6">
+    {currentStation && <div data-hq-fixed-player className="fixed inset-x-0 bottom-0 z-[60] border-t border-white/10 bg-[#0c1016]/95 px-3 py-2.5 shadow-xl backdrop-blur-2xl sm:px-6">
       <div className="mx-auto flex max-w-7xl items-center gap-3">
         <div className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-white/10 bg-white/[0.04] p-1">
           {logoForStation(currentStation.id) ? <img src={logoForStation(currentStation.id)} alt="" className="h-full w-full object-contain" /> : <span className="font-bold text-[var(--theme-soft)]">{countryFlag(currentStation.country, stationLogos[currentStation.id]?.countryCode || "") || currentStation.name.slice(0, 2).toUpperCase()}</span>}
