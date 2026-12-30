@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-30T11:43:37.027374+00:00",
-  "count": 838,
+  "updatedAt": "2026-12-30T11:46:19.505801+00:00",
+  "count": 839,
   "stations": [
     {
       "id": "847ab878-67d8-49c1-9587-4098f3da3515",
@@ -26850,6 +26850,36 @@
       },
       "reviewDecision": "KEEP",
       "reviewedAt": "2026-12-30T11:43:37.027374+00:00"
+    },
+    {
+      "id": "11433397-9ff8-4f80-a570-c233e56a70d1",
+      "name": "TjenaMors Radio!",
+      "country": "Sweden",
+      "countryCode": "SE",
+      "language": "Swedish",
+      "genres": [
+        "punk",
+        "ska",
+        "oi",
+        "rock",
+        "metal",
+        "underground"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 192,
+      "streamUrl": "https://radio.tjenamors.se/listen/tjenamors_radio/radio.mp3",
+      "homepage": "https://tjenamors.se/",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "notes": "Stream documentato da fonti esterne; ascolto effettivo nell'app da confermare."
+      },
+      "reviewDecision": "KEEP",
+      "reviewedAt": "2026-12-30T11:46:19.505801+00:00",
+      "reviewNotes": "Web radio indipendente svedese specializzata in punk, ska, Oi!, rock e metal."
     }
   ]
 }
