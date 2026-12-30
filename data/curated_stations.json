@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-29T10:11:03.239962+00:00",
-  "count": 826,
+  "updatedAt": "2026-12-30T09:49:20Z",
+  "count": 833,
   "stations": [
     {
       "id": "847ab878-67d8-49c1-9587-4098f3da3515",
@@ -26679,6 +26679,42 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "Direct stream tested from Mac: HTTP 200, audio/mpeg. Declared bitrate 160 kbps.",
       "reviewedAt": "2026-12-29T09:17:16.467144+00:00"
+    },
+    {
+      "id": "f0c263a5-e815-462e-ad8a-fff64a72b62f",
+      "name": "Best of Rammstein",
+      "country": "Germany",
+      "countryCode": "DE",
+      "state": "Lower Saxony",
+      "language": "german",
+      "genres": [
+        "industrial",
+        "industrial metal",
+        "industrial rock",
+        "neue deutsche härte",
+        "metal",
+        "rock",
+        "rammstein"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 256,
+      "streamUrl": "https://bestofrockfm.stream.vip/rammstein/mp3-256/radiosure/",
+      "homepage": "https://www.best-of-rock.fm/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": null
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Canale Best of Rock.FM dedicato ai Rammstein e ai loro progetti. Stream MP3 256 kbps verificato tecnicamente.",
+      "reviewedAt": "2026-12-30T09:49:20Z"
     }
   ]
 }
