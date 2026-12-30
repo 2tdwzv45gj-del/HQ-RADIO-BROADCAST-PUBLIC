@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-30T11:20:30.649272+00:00",
-  "count": 835,
+  "updatedAt": "2026-12-30T11:43:37.027374+00:00",
+  "count": 838,
   "stations": [
     {
       "id": "847ab878-67d8-49c1-9587-4098f3da3515",
@@ -26763,6 +26763,93 @@
       },
       "reviewDecision": "KEEP",
       "reviewedAt": "2026-12-30T11:20:30.649272+00:00"
+    },
+    {
+      "id": "b13ea40a-a165-49f5-b2ad-9fa0387ddc4a",
+      "name": "P6 Rock",
+      "country": "Norway",
+      "countryCode": "NO",
+      "state": "Oslo",
+      "language": "Norwegian",
+      "genres": [
+        "classic rock",
+        "hard rock",
+        "heavy metal",
+        "rock"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://p6.p4groupaudio.com/P06_MM",
+      "homepage": "https://www.lydenavnorge.no/p6/",
+      "lastCheckOk": true,
+      "reviewNotes": "Canale norvegese P4 dedicato ai classici rock; stream diretto documentato e segnalato funzionante da fonti esterne.",
+      "votes": 0,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "notes": "Riproduzione effettiva non ancora confermata nell'app."
+      },
+      "reviewDecision": "KEEP",
+      "reviewedAt": "2026-12-30T11:43:37.027374+00:00"
+    },
+    {
+      "id": "383e6a45-6ef1-4633-9521-2e7458842718",
+      "name": "NRK P3 Musikk",
+      "country": "Norway",
+      "countryCode": "NO",
+      "state": "Oslo",
+      "language": "Norwegian",
+      "genres": [
+        "alternative",
+        "alternative rock",
+        "indie",
+        "rock"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 192,
+      "streamUrl": "https://lyd.nrk.no/icecast/mp3/high/bkaen3z6bl/p3musikk",
+      "homepage": "https://radio.nrk.no/direkte/p3musikk",
+      "lastCheckOk": true,
+      "reviewNotes": "Canale NRK attuale, già denominato P13; stream MP3 diretto documentato e controllato recentemente da fonti esterne.",
+      "votes": 0,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "notes": "Riproduzione effettiva non ancora confermata nell'app."
+      },
+      "reviewDecision": "KEEP",
+      "reviewedAt": "2026-12-30T11:43:37.027374+00:00"
+    },
+    {
+      "id": "c36f298c-2cb7-4a5a-bd43-5ab3e350de71",
+      "name": "Radio ROX 90.1",
+      "country": "Norway",
+      "countryCode": "NO",
+      "state": "Oslo",
+      "language": "Norwegian",
+      "genres": [
+        "rock",
+        "alternative rock",
+        "indie",
+        "pop"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 128,
+      "streamUrl": "https://stream.oneplay.no/rox128",
+      "homepage": "https://dinlyd.no/radiorox/",
+      "lastCheckOk": false,
+      "reviewNotes": "Emittente norvegese rock, indie e pop. Endpoint HTTPS candidato documentato in una lista di stream precedente; non verificato recentemente.",
+      "votes": 0,
+      "qualityClass": "HQ_CANDIDATE",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "notes": "Riproduzione effettiva non ancora confermata nell'app."
+      },
+      "reviewDecision": "KEEP",
+      "reviewedAt": "2026-12-30T11:43:37.027374+00:00"
     }
   ]
 }
