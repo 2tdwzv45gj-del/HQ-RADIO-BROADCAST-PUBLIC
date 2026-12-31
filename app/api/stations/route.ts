@@ -19,6 +19,7 @@ type CuratedStation = {
   votes?: number;
   lastCheckOk?: boolean;
   reviewDecision?: string;
+  collection?: string;
 };
 
 export async function GET(request: Request) {
@@ -74,6 +75,7 @@ export async function GET(request: Request) {
         favicon: station.favicon || (station.homepage ? `https://www.google.com/s2/favicons?domain_url=${encodeURIComponent(station.homepage)}&sz=128` : ""),
         votes: Number(station.votes) || 0,
         lastCheckOk: station.lastCheckOk === true,
+        collection: station.collection || "",
         source: "curated",
       }));
     const manualResults = manual
@@ -98,6 +100,7 @@ export async function GET(request: Request) {
         favicon: typeof station.favicon === "string" && station.favicon ? station.favicon : (typeof station.homepage === "string" && station.homepage ? `https://www.google.com/s2/favicons?domain_url=${encodeURIComponent(station.homepage)}&sz=128` : ""),
         votes: 0,
         lastCheckOk: station.verification === "verified",
+        collection: "",
         source: "manual",
       }));
     const byUrl = new Map<string, (typeof curatedResults)[number] | (typeof manualResults)[number]>();

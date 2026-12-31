@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-31T16:59:57.621Z",
-  "count": 855,
+  "updatedAt": "2026-12-31T17:29:31.912485+00:00",
+  "count": 861,
   "stations": [
     {
       "id": "847ab878-67d8-49c1-9587-4098f3da3515",
@@ -10622,7 +10622,8 @@
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
-      "reviewedAt": "2026-10-13T21:25:37.380Z"
+      "reviewedAt": "2026-10-13T21:25:37.380Z",
+      "collection": "web-radio"
     },
     {
       "id": "ce1e9521-8ad2-4e1a-a092-b3e08e6268c5",
@@ -16972,7 +16973,8 @@
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
-      "reviewedAt": "2026-10-13T11:17:53.596Z"
+      "reviewedAt": "2026-10-13T11:17:53.596Z",
+      "collection": "web-radio"
     },
     {
       "id": "e828642b-336b-44b1-abec-ac3a24b0be7e",
@@ -17008,7 +17010,8 @@
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
-      "reviewedAt": "2026-10-15T19:28:06.372Z"
+      "reviewedAt": "2026-10-15T19:28:06.372Z",
+      "collection": "web-radio"
     },
     {
       "id": "cf6c6afe-19bc-11ea-a620-52543be04c81",
@@ -17044,7 +17047,8 @@
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
-      "reviewedAt": "2026-10-15T19:27:58.463Z"
+      "reviewedAt": "2026-10-15T19:27:58.463Z",
+      "collection": "web-radio"
     },
     {
       "id": "9fe19f6a-6e9c-4c58-bdf1-4d8431934d09",
@@ -17080,7 +17084,8 @@
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
-      "reviewedAt": "2026-10-14T12:57:46.710Z"
+      "reviewedAt": "2026-10-14T12:57:46.710Z",
+      "collection": "web-radio"
     },
     {
       "id": "d88c0d24-adb2-11e9-88f4-52543be04c81",
@@ -17116,7 +17121,8 @@
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
-      "reviewedAt": "2026-10-13T21:31:21.028Z"
+      "reviewedAt": "2026-10-13T21:31:21.028Z",
+      "collection": "web-radio"
     },
     {
       "id": "02f3876d-ee77-449b-bae4-6cbb335d414b",
@@ -17152,7 +17158,8 @@
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
-      "reviewedAt": "2026-10-14T12:42:11.184Z"
+      "reviewedAt": "2026-10-14T12:42:11.184Z",
+      "collection": "web-radio"
     },
     {
       "id": "5681d06a-f5af-11e9-bbf2-52543be04c81",
@@ -17188,7 +17195,8 @@
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
-      "reviewedAt": "2026-10-13T21:26:54.937Z"
+      "reviewedAt": "2026-10-13T21:26:54.937Z",
+      "collection": "web-radio"
     },
     {
       "id": "786d2939-00eb-479d-b3f0-f0f7673ea7e0",
@@ -17224,7 +17232,8 @@
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
-      "reviewedAt": "2026-10-14T07:26:47.851Z"
+      "reviewedAt": "2026-10-14T07:26:47.851Z",
+      "collection": "web-radio"
     },
     {
       "id": "7fa043b5-6a69-40ce-abaa-2274634484bc",
@@ -20418,7 +20427,8 @@
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
-      "reviewedAt": "2026-10-14T16:10:14.541Z"
+      "reviewedAt": "2026-10-14T16:10:14.541Z",
+      "collection": "gaming"
     },
     {
       "id": "2d9dfa25-7379-460b-8cd0-fe163af26ebe",
@@ -22167,7 +22177,8 @@
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
-      "reviewedAt": "2026-10-14T16:09:53.027Z"
+      "reviewedAt": "2026-10-14T16:09:53.027Z",
+      "collection": "gaming"
     },
     {
       "id": "b445d099-6958-11ea-b1cf-52543be04c81",
@@ -22199,7 +22210,8 @@
       },
       "reviewDecision": "KEEP",
       "reviewNotes": "",
-      "reviewedAt": "2026-10-14T16:09:47.182Z"
+      "reviewedAt": "2026-10-14T16:09:47.182Z",
+      "collection": "gaming"
     },
     {
       "id": "1f6cc2e1-fe65-4356-a5e2-cdd6cc083ee7",
@@ -27397,6 +27409,212 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "Added during Ukrainian radio catalog expansion.",
       "reviewedAt": "2026-12-31T16:59:57.621Z"
+    },
+    {
+      "id": "3da81734-0816-43c2-9373-da1c3fea1896",
+      "name": "RadioSEGA",
+      "country": "International",
+      "countryCode": "",
+      "state": "",
+      "language": "English",
+      "genres": [
+        "gaming",
+        "video game music",
+        "SEGA",
+        "soundtracks"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 0,
+      "streamUrl": "https://icecast.radiosega.net/rs-mpeg.mp3",
+      "homepage": "https://www.radiosega.net/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Endpoint risponde con audio MPEG nel test HTTP. Stabilità e bitrate effettivo non certificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Inserita nella raccolta Gaming Radio. Endpoint con risposta audio HTTP verificata; qualità e stabilità da verificare in ascolto.",
+      "reviewedAt": "2026-12-31T17:29:31.911965+00:00",
+      "collection": "gaming"
+    },
+    {
+      "id": "6985a4df-0b4b-40de-9214-7c58186b306d",
+      "name": "Kohina Retro",
+      "country": "International",
+      "countryCode": "",
+      "state": "",
+      "language": "English",
+      "genres": [
+        "gaming",
+        "retro gaming",
+        "chiptune",
+        "8-bit",
+        "soundtracks"
+      ],
+      "codecDeclared": "OGG",
+      "bitrateDeclared": 0,
+      "streamUrl": "https://kohina.brona.dk/icecast/stream.ogg",
+      "homepage": "https://kohina.net/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Endpoint risponde con audio OGG nel test HTTP. Stabilità e bitrate effettivo non certificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Inserita nella raccolta Gaming Radio. Endpoint con risposta audio HTTP verificata; qualità e stabilità da verificare in ascolto.",
+      "reviewedAt": "2026-12-31T17:29:31.912293+00:00",
+      "collection": "gaming"
+    },
+    {
+      "id": "463a19f7-cbf0-4a74-8a84-40e3aeb0f71d",
+      "name": "CVGM Radio",
+      "country": "International",
+      "countryCode": "",
+      "state": "",
+      "language": "English",
+      "genres": [
+        "gaming",
+        "video game music",
+        "soundtracks",
+        "retro gaming"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 0,
+      "streamUrl": "https://slacker.cvgm.net/cvgm192",
+      "homepage": "https://radio.cvgm.net/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Endpoint risponde con audio MPEG nel test HTTP. Stabilità e bitrate effettivo non certificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Inserita nella raccolta Gaming Radio. Endpoint con risposta audio HTTP verificata; qualità e stabilità da verificare in ascolto.",
+      "reviewedAt": "2026-12-31T17:29:31.912304+00:00",
+      "collection": "gaming"
+    },
+    {
+      "id": "6de42ecc-2709-4d0c-a612-2220ef9f4a99",
+      "name": "SceneSat Main",
+      "country": "International",
+      "countryCode": "",
+      "state": "",
+      "language": "English",
+      "genres": [
+        "gaming",
+        "demoscene",
+        "chiptune",
+        "electronic",
+        "soundtracks"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 0,
+      "streamUrl": "https://streams.scenesat.com/main/standard.mp3",
+      "homepage": "https://scenesat.com/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Endpoint risponde con audio MPEG nel test HTTP. Stabilità e bitrate effettivo non certificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Inserita nella raccolta Gaming Radio. Endpoint con risposta audio HTTP verificata; qualità e stabilità da verificare in ascolto.",
+      "reviewedAt": "2026-12-31T17:29:31.912311+00:00",
+      "collection": "gaming"
+    },
+    {
+      "id": "40287fa1-b2ef-401a-a5ae-cedb0b8338e2",
+      "name": "Game That Tune",
+      "country": "International",
+      "countryCode": "",
+      "state": "",
+      "language": "English",
+      "genres": [
+        "gaming",
+        "video game music",
+        "soundtracks",
+        "covers"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 0,
+      "streamUrl": "https://icecast.gttradio.com/mp3_gtt_320k",
+      "homepage": "https://gttradio.com/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Endpoint risponde con audio MPEG nel test HTTP. Stabilità e bitrate effettivo non certificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Inserita nella raccolta Gaming Radio. Endpoint con risposta audio HTTP verificata; qualità e stabilità da verificare in ascolto.",
+      "reviewedAt": "2026-12-31T17:29:31.912318+00:00",
+      "collection": "gaming"
+    },
+    {
+      "id": "53774ad3-1671-47df-92b9-bbaa900f92ae",
+      "name": "OME Radio",
+      "country": "International",
+      "countryCode": "",
+      "state": "",
+      "language": "English",
+      "genres": [
+        "gaming",
+        "video game music",
+        "soundtracks",
+        "covers"
+      ],
+      "codecDeclared": "MP3",
+      "bitrateDeclared": 0,
+      "streamUrl": "https://nexus.omeradio.com/listen/omeradio/radio.mp3",
+      "homepage": "https://omeradio.com/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Endpoint risponde con audio MPEG nel test HTTP. Stabilità e bitrate effettivo non certificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Inserita nella raccolta Gaming Radio. Endpoint con risposta audio HTTP verificata; qualità e stabilità da verificare in ascolto.",
+      "reviewedAt": "2026-12-31T17:29:31.912324+00:00",
+      "collection": "gaming"
     }
   ]
 }
