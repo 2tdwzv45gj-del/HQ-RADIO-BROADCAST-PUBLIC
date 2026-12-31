@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://hqradiobroadcast.app/sitemap.xml",
+    sitemap: "https://www.hqradiobroadcast.app/sitemap.xml",
   };
 }

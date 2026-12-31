@@ -14,16 +14,16 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hqradiobroadcast.app"),
+  metadataBase: new URL("https://www.hqradiobroadcast.app"),
   title: "Listen to Radio Stations Worldwide | HQ RADIO BROADCAST",
   description:
     "Discover and listen to radio stations from around the world. Explore music, genres and radio stations by country with HQ RADIO BROADCAST.",
   alternates: {
-    canonical: "https://hqradiobroadcast.app",
+    canonical: "https://www.hqradiobroadcast.app",
   },
   openGraph: {
     type: "website",
-    url: "https://hqradiobroadcast.app",
+    url: "https://www.hqradiobroadcast.app",
     siteName: "HQ RADIO BROADCAST",
     title: "Listen to Radio Stations Worldwide | HQ RADIO BROADCAST",
     description:
