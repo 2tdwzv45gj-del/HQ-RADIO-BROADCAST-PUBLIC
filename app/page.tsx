@@ -14,7 +14,6 @@ type Station = {
   homepage: string;
   favicon?: string;
   source?: string;
-  collection?: string;
 };
 
 const COUNTRY_CODES: Record<string, string> = {
@@ -66,7 +65,6 @@ export default function Home() {
   const [exploreMode, setExploreMode] = useState<"geography" | "genre" | "">("");
   const [selectedContinent, setSelectedContinent] = useState("Europe");
   const [genre, setGenre] = useState("All stations");
-  const [collectionFilter, setCollectionFilter] = useState<"all" | "gaming" | "web-radio">("all");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [playing, setPlaying] = useState("");
@@ -465,9 +463,8 @@ export default function Home() {
     const codec = (s.codec || "").toUpperCase();
     const minBitrate = codec === "AAC" ? 128 : 192;
     const matchesQuality = quality === "All streams" || s.bitrate >= minBitrate;
-    const matchesCollection = collectionFilter === "all" || s.collection === collectionFilter;
-    return matchesText && matchesGenre && matchesCountry && matchesQuality && matchesCollection;
-  }), [stations, query, genre, country, quality, collectionFilter]);
+    return matchesText && matchesGenre && matchesCountry && matchesQuality;
+  }), [stations, query, genre, country, quality]);
 
   const savedStations = useMemo(() => personalStations.filter(s => {
     const text = [s.name, s.country, s.tags, s.codec].join(" ").toLowerCase();
@@ -986,34 +983,6 @@ export default function Home() {
       <h1 className="text-5xl font-semibold sm:text-7xl">The world sounds <span className="text-[var(--theme-accent)]">better</span> here.</h1>
       <p className="mt-6 max-w-2xl leading-7 text-slate-400">Discover radio stations around the world with declared bitrate of at least 192 kbps.</p>
       <input value={query} onChange={e => { setQuery(e.target.value); setShowResults(true); }} onKeyDown={e => { if (e.key === "Enter") setShowResults(true); }} placeholder="Search stations, countries or genres..." className="mt-8 w-full rounded-xl border border-white/10 bg-white/5 px-5 py-4 outline-none focus:border-amber-300 sm:max-w-2xl" />
-      <div className="mt-6 grid gap-4 sm:grid-cols-2">
-        <button type="button"
-          onClick={() => { setCollectionFilter("web-radio"); setCountry("All countries"); setGenre("All stations"); setQuality("All streams"); setQuery(""); setShowResults(true); setExploreMode(""); }}
-          aria-pressed={collectionFilter === "web-radio"}
-          className={`group relative min-h-40 overflow-hidden rounded-2xl border p-6 text-left transition hover:-translate-y-1 hover:shadow-xl ${collectionFilter === "web-radio" ? "border-[var(--theme-accent)] bg-amber-500/15" : "border-white/15 bg-gradient-to-br from-amber-500/20 via-orange-900/30 to-slate-950"}`}>
-          <span className="absolute -right-3 -top-5 text-8xl opacity-20" aria-hidden="true">🌐</span>
-          <span className="relative block text-xs font-semibold tracking-[.25em] text-amber-200">CURATED INTERNATIONAL STREAMS</span>
-          <span className="relative mt-3 block text-3xl font-semibold text-white">Web Radio</span>
-          <span className="relative mt-2 block text-sm text-slate-300">Radio Paradise, KEXP and selected international web stations.</span>
-          <span className="relative mt-5 inline-block rounded-lg border border-amber-200/30 bg-black/20 px-4 py-2 text-sm font-semibold text-amber-100">{stations.filter(s => s.collection === "web-radio").length} streams · Explore →</span>
-        </button>
-        <button type="button"
-          onClick={() => { setCollectionFilter("gaming"); setCountry("All countries"); setGenre("All stations"); setQuality("All streams"); setQuery(""); setShowResults(true); setExploreMode(""); }}
-          aria-pressed={collectionFilter === "gaming"}
-          className={`group relative min-h-40 overflow-hidden rounded-2xl border p-6 text-left transition hover:-translate-y-1 hover:shadow-xl ${collectionFilter === "gaming" ? "border-[var(--theme-accent)] bg-purple-500/15" : "border-white/15 bg-gradient-to-br from-purple-500/20 via-indigo-900/30 to-slate-950"}`}>
-          <span className="absolute -right-3 -top-5 text-8xl opacity-20" aria-hidden="true">🎮</span>
-          <span className="relative block text-xs font-semibold tracking-[.25em] text-purple-200">GAMES · SIMULATORS · RETRO</span>
-          <span className="relative mt-3 block text-3xl font-semibold text-white">Gaming Radio</span>
-          <span className="relative mt-2 block text-sm text-slate-300">Simulator radios, video game music, chiptune and retro soundtracks.</span>
-          <span className="relative mt-5 inline-block rounded-lg border border-purple-200/30 bg-black/20 px-4 py-2 text-sm font-semibold text-purple-100">{stations.filter(s => s.collection === "gaming").length} streams · Explore →</span>
-        </button>
-      </div>
-      {collectionFilter !== "all" && <button type="button"
-        onClick={() => { setCollectionFilter("all"); setShowResults(true); }}
-        className="mt-4 rounded-lg border border-white/15 px-4 py-2 text-sm text-slate-300 hover:border-[var(--theme-accent)]">
-        Show all radio stations
-      </button>}
-
       <div className="mt-8 grid gap-4 sm:grid-cols-2">
         <button type="button"
           onClick={() => setExploreMode(exploreMode === "geography" ? "" : "geography")}
