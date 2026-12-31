@@ -309,7 +309,7 @@ export default function Home() {
   const [country, setCountry] = useState("All countries");
   const [quality, setQuality] = useState("All streams");
   const countries = useMemo(() => Array.from(new Set(stations.map(s => normalizeCountryFilter(s.country)).filter(Boolean))).sort(), [stations]);
-  const genres = ["All stations", "Rock", "Metal", "Hard Rock", "Alternative", "Pop", "Dance / EDM", "House", "Techno", "Trance", "Jazz", "Blues", "Ambient", "Lounge / Chillout", "Hip Hop / Rap", "Reggae", "Soul / Funk", "Country", "Folk", "Sport"];
+  const genres = ["All stations", "Rock", "Metal", "Hard Rock", "Alternative", "Pop", "Dance / EDM", "House", "Techno", "Trance", "Jazz", "Blues", "Ambient", "Lounge / Chillout", "Hip Hop / Rap", "Reggae", "Soul / Funk", "Country", "Folk", "Tango", "Sport"];
 
   const continentCountries: Record<string, string[]> = {
     "Europe": [
@@ -454,6 +454,7 @@ export default function Home() {
       "Lounge / Chillout": ["lounge", "chillout", "chill out", "downtempo"], "Hip Hop / Rap": ["hip hop", "hiphop", "rap"],
       "Reggae": ["reggae", "ska", "dub"], "Soul / Funk": ["soul", "funk", "motown"],
       "Country": ["country", "bluegrass"], "Folk": ["folk", "acoustic", "singer songwriter"],
+      "Tango": ["tango", "tango argentino", "tango nuevo"],
       "Sport": ["sport", "sports"]
     };
     const normalizedTags = normalizeGenre(s.tags || "");

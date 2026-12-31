@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "Review Lab",
-  "updatedAt": "2026-12-31T16:59:57.621Z",
-  "count": 855,
+  "updatedAt": "2026-12-31T17:47:05.640630+00:00",
+  "count": 857,
   "stations": [
     {
       "id": "847ab878-67d8-49c1-9587-4098f3da3515",
@@ -27397,6 +27397,62 @@
       "reviewDecision": "KEEP",
       "reviewNotes": "Added during Ukrainian radio catalog expansion.",
       "reviewedAt": "2026-12-31T16:59:57.621Z"
+    },
+    {
+      "id": "54d5cf3f-7382-4b34-a5ba-cdf62b3c85c3",
+      "name": "Tango Radio CAFF",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "state": "Buenos Aires",
+      "language": "spanish",
+      "genres": [
+        "tango"
+      ],
+      "bitrateDeclared": 0,
+      "streamUrl": "https://streams.radio.co/s6b80bc417/listen",
+      "homepage": "https://www.radiocaff.com.ar/",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Endpoint HTTP audio test superato; ascolto e stabilità non ancora verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova stazione tango; bitrate non dichiarato."
+    },
+    {
+      "id": "2656b30b-24ae-485b-a72d-f37bf2df157e",
+      "name": "Naranjo FM",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "state": "Córdoba",
+      "language": "spanish",
+      "genres": [
+        "tango"
+      ],
+      "bitrateDeclared": 0,
+      "streamUrl": "https://radio02.ferozo.com/proxy/ra02001228?mp=/stream",
+      "homepage": "https://netplayer.net/radio/naranjo-fm-56469/listen",
+      "favicon": "",
+      "votes": 0,
+      "lastCheckOk": true,
+      "qualityClass": "UNVERIFIED",
+      "audioVerification": {
+        "status": "NOT_TESTED",
+        "checkedAt": null,
+        "measuredCodec": null,
+        "measuredBitrate": null,
+        "stability": null,
+        "notes": "Endpoint HTTP audio test superato; ascolto e stabilità non ancora verificati."
+      },
+      "reviewDecision": "KEEP",
+      "reviewNotes": "Nuova stazione tango; bitrate non dichiarato."
     }
   ]
 }
