@@ -14,8 +14,28 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "HQ RADIO BROADCAST",
-  description: "HQ RADIO BROADCAST - Listen to radio stations worldwide.",
+  metadataBase: new URL("https://hqradiobroadcast.app"),
+  title: "Listen to Radio Stations Worldwide | HQ RADIO BROADCAST",
+  description:
+    "Discover and listen to radio stations from around the world. Explore music, genres and radio stations by country with HQ RADIO BROADCAST.",
+  alternates: {
+    canonical: "https://hqradiobroadcast.app",
+  },
+  openGraph: {
+    type: "website",
+    url: "https://hqradiobroadcast.app",
+    siteName: "HQ RADIO BROADCAST",
+    title: "Listen to Radio Stations Worldwide | HQ RADIO BROADCAST",
+    description:
+      "Discover and listen to radio stations from around the world. Explore music, genres and radio stations by country.",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary",
+    title: "Listen to Radio Stations Worldwide | HQ RADIO BROADCAST",
+    description:
+      "Discover and listen to radio stations from around the world. Explore music, genres and radio stations by country.",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
