@@ -891,7 +891,11 @@ export default function Home() {
     <header className="border-b border-white/10 px-6 py-5">
       <div className="mx-auto flex max-w-7xl items-center gap-3">
         <img src="/icons/icon-192.png" alt="HQ Radio Broadcast logo" className="h-10 w-10 shrink-0 rounded-xl border-2 border-[var(--theme-accent)] object-cover shadow-[0_0_12px_var(--theme-accent)]" />
-        <div><strong className="tracking-[0.16em]">RADIO BROADCAST</strong><p className="text-xs text-slate-400">THE WORLD, IN HIGH QUALITY</p></div>
+        <div className="min-w-0">
+          <strong className="block text-sm font-bold tracking-[0.16em] text-white sm:text-base">HQ RADIO BROADCAST</strong>
+          <span className="mt-1 block text-sm font-semibold tracking-wide text-[var(--theme-soft)]">The World Is Your Radio.</span>
+          <span className="mt-1 block text-[10px] font-medium tracking-[0.12em] text-slate-400 sm:text-xs">FREE. CLEAN. NO ADS. JUST RADIO.</span>
+        </div>
         <div className="relative ml-auto"><button type="button" onClick={() => setSettingsOpen(open => !open)} aria-label="Settings" aria-expanded={settingsOpen} className="grid h-10 w-10 place-items-center rounded-xl border border-white/15 bg-white/5 text-xl text-slate-200 transition hover:border-[var(--theme-accent)]" title="Settings">⚙</button>{settingsOpen && <div className="absolute right-0 top-12 z-50 w-60 rounded-xl border border-white/15 bg-[#151a22] p-4 shadow-2xl"><h2 className="mb-3 text-sm font-semibold text-white">Settings</h2><label className="mb-3 block text-xs text-slate-400">Appearance · Choose your atmosphere</label><div className="grid grid-cols-2 gap-2">{Object.entries(themePresets).map(([key, preset]) => <button key={key} type="button" onClick={() => setTheme(key)} aria-pressed={theme === key} className={`flex min-h-16 items-center gap-2 rounded-xl border p-2 text-left transition hover:-translate-y-0.5 ${theme === key ? "border-[var(--theme-accent)] bg-white/10 ring-1 ring-[var(--theme-accent)]/40" : "border-white/10 bg-black/20 hover:border-white/30"}`}><span className="h-9 w-9 shrink-0 rounded-lg border border-white/15 shadow-inner" style={{ background: preset.swatch }} /><span className="min-w-0"><span className="block text-xs font-semibold leading-tight text-white">{preset.label}</span>{theme === key && <span className="mt-1 block text-[10px] text-[var(--theme-soft)]">Selected ✓</span>}</span></button>)}</div><label htmlFor="hq-visual-style" className="mb-2 mt-4 block text-xs text-slate-400">Visual Environment</label>
         <select id="hq-visual-style" value={visualStyle} onChange={e => setVisualStyle(e.target.value)} className="w-full rounded-lg border border-white/15 bg-[#0a0d12] px-3 py-2 text-sm text-white">
           {Object.entries(visualPresets).map(([key, preset]) => (
@@ -1023,13 +1027,13 @@ export default function Home() {
         <div className="flex flex-wrap gap-2">
           {countries.filter(countryName => continentCountries[selectedContinent]?.includes(countryName)).map(countryName => (
             <button key={countryName} type="button"
-              onClick={() => { setCountry(countryName); setGenre("All stations"); setQuery(""); setShowResults(true); }}
+              onClick={() => { setCountry(countryName); setGenre("All stations"); setQuery(""); setShowResults(true); setExploreMode(""); }}
               className={`rounded-full border px-3 py-2 text-sm transition ${country === countryName ? "border-[var(--theme-accent)] bg-[var(--theme-accent)]/15 text-[var(--theme-soft)]" : "border-white/10 bg-white/[0.04] text-slate-200 hover:border-[var(--theme-accent)]"}`}>
               {countryFlag(countryName)} {countryName}
             </button>
           ))}
         </div>
-        <button type="button" onClick={() => { setCountry("All countries"); setShowResults(true); }}
+        <button type="button" onClick={() => { setCountry("All countries"); setShowResults(true); setExploreMode(""); }}
           className="mt-5 rounded-lg border border-white/15 px-4 py-2 text-sm text-slate-300 hover:border-[var(--theme-accent)]">
           Show all countries
         </button>
@@ -1041,14 +1045,14 @@ export default function Home() {
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
           {genres.filter(item => item !== "All stations").map((item, index) => (
             <button key={item} type="button"
-              onClick={() => { setGenre(item); setCountry("All countries"); setQuery(""); setShowResults(true); }}
+              onClick={() => { setGenre(item); setCountry("All countries"); setQuery(""); setShowResults(true); setExploreMode(""); }}
               className={`rounded-xl border p-4 text-left transition hover:-translate-y-0.5 hover:border-[var(--theme-accent)] ${genre === item ? "border-[var(--theme-accent)] bg-[var(--theme-accent)]/10 text-[var(--theme-soft)]" : "border-white/10 bg-black/10 text-white"}`}>
               <span className="mb-2 block text-xl" aria-hidden="true">{["🎸","🤘","⚡","🎧","🎤","🪩","🏠","🔊","🌌","🎷","🎺","🌿","🌙","🎙️","🌴","🎹","🤠","🪕","⚽"][index] || "♫"}</span>
               <span className="text-sm font-semibold">{item}</span>
             </button>
           ))}
         </div>
-        <button type="button" onClick={() => { setGenre("All stations"); setShowResults(true); }}
+        <button type="button" onClick={() => { setGenre("All stations"); setShowResults(true); setExploreMode(""); }}
           className="mt-5 rounded-lg border border-white/15 px-4 py-2 text-sm text-slate-300 hover:border-[var(--theme-accent)]">
           Show all genres
         </button>
